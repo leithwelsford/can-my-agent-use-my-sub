@@ -3,7 +3,7 @@ import { buildRssFeed, changeAnchors } from '@/lib/changes';
 import type { Change } from '@/lib/data/schema';
 import { formatDate, formatDateCompact, isPast, isStale } from '@/lib/dates';
 import { buildIssueUrl, buildMailtoUrl } from '@/lib/report';
-import { getAnalyticsConfig } from '@/lib/site';
+import { getAnalyticsConfig, isVercelAnalyticsEnabled } from '@/lib/site';
 import { getSponsorConfig, getSponsorSlots, hasBookedSponsors } from '@/lib/sponsors';
 
 const change = (overrides: Partial<Change> = {}): Change => ({
@@ -103,6 +103,16 @@ describe('analytics', () => {
       getAnalyticsConfig({ NEXT_PUBLIC_PLAUSIBLE_DOMAIN: 'site.example', NEXT_PUBLIC_PLAUSIBLE_SCRIPT_URL: 'https://stats.example/js/s.js' })
         ?.scriptUrl,
     ).toBe('https://stats.example/js/s.js');
+  });
+});
+
+describe('Vercel analytics', () => {
+  it('is off unless switched on explicitly', () => {
+    expect(isVercelAnalyticsEnabled({})).toBe(false);
+    expect(isVercelAnalyticsEnabled({ NEXT_PUBLIC_VERCEL_ANALYTICS: '' })).toBe(false);
+    expect(isVercelAnalyticsEnabled({ NEXT_PUBLIC_VERCEL_ANALYTICS: '0' })).toBe(false);
+    expect(isVercelAnalyticsEnabled({ NEXT_PUBLIC_VERCEL_ANALYTICS: '1' })).toBe(true);
+    expect(isVercelAnalyticsEnabled({ NEXT_PUBLIC_VERCEL_ANALYTICS: ' True ' })).toBe(true);
   });
 });
 

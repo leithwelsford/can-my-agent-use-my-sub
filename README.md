@@ -255,7 +255,8 @@ The build only **warns** when:
 | `content/site.yaml` | Contact email (optional; leave empty to show none), the GitHub repo that "report a change" opens issues on, the X handle used in card tags |
 | `content/sponsors.yaml` | The sponsor price label shown on `/sponsor`, the number of slots (8) and the sponsors in them |
 | `NEXT_PUBLIC_SITE_URL` | Public base URL, no trailing slash. Used for canonical links, Open Graph and Twitter image URLs, the sitemap and the RSS feed. Defaults to the placeholder `https://canmyagentusemysub.example` |
-| `NEXT_PUBLIC_PLAUSIBLE_DOMAIN` | Turns on Plausible analytics for that domain. Unset means no analytics script at all |
+| `NEXT_PUBLIC_VERCEL_ANALYTICS` | Set to `1` to load Vercel Web Analytics. It only counts visits on a Vercel project that has Web Analytics switched on. Unset means the script is not loaded |
+| `NEXT_PUBLIC_PLAUSIBLE_DOMAIN` | Turns on Plausible analytics for that domain. Unset means the Plausible script is not loaded |
 | `NEXT_PUBLIC_PLAUSIBLE_SCRIPT_URL` | Optional. Overrides the Plausible script URL (default `https://plausible.io/js/script.js`) |
 | `DATA_DIR` | Optional. Reads data from another directory instead of `data/` |
 
@@ -288,6 +289,7 @@ Environment variables (set for Production, and for Preview if you want previews 
 | --- | --- |
 | `NODE_VERSION` | `22` |
 | `NEXT_PUBLIC_SITE_URL` | The public URL, for example `https://your-domain.example` (no trailing slash) |
+| `NEXT_PUBLIC_VERCEL_ANALYTICS` | Optional. `1` to use Vercel Web Analytics, after switching it on for the project in Vercel |
 | `NEXT_PUBLIC_PLAUSIBLE_DOMAIN` | Optional. Your domain as registered in Plausible |
 | `NEXT_PUBLIC_PLAUSIBLE_SCRIPT_URL` | Optional. Only if you self-host or proxy Plausible |
 

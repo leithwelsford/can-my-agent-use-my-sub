@@ -38,6 +38,16 @@ export function getSiteConfig(): SiteConfig {
   return cachedConfig;
 }
 
+/**
+ * Vercel Web Analytics stays off unless NEXT_PUBLIC_VERCEL_ANALYTICS is "1" or "true" at build time.
+ * It only counts anything on a Vercel project that has Web Analytics switched on, so builds
+ * elsewhere (local, forks, other hosts) leave it unset and load no script.
+ */
+export function isVercelAnalyticsEnabled(env: Record<string, string | undefined> = process.env): boolean {
+  const value = env.NEXT_PUBLIC_VERCEL_ANALYTICS?.trim().toLowerCase();
+  return value === '1' || value === 'true';
+}
+
 /** Plausible stays off unless NEXT_PUBLIC_PLAUSIBLE_DOMAIN is set at build time. */
 export function getAnalyticsConfig(env: Record<string, string | undefined> = process.env) {
   const domain = env.NEXT_PUBLIC_PLAUSIBLE_DOMAIN?.trim();

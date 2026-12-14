@@ -1,11 +1,21 @@
 import type { Metadata, Viewport } from 'next';
+import { Analytics } from '@vercel/analytics/next';
 import Link from 'next/link';
 import { focusRing, link, muted } from '@/components/ui';
 import { loadSite } from '@/lib/data';
 import { formatDate } from '@/lib/dates';
 import { pageMetadata } from '@/lib/metadata';
 import { ogImagePath } from '@/lib/routes';
-import { DISCLAIMER, getAnalyticsConfig, getSiteConfig, SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL } from '@/lib/site';
+import {
+  DISCLAIMER,
+  getAnalyticsConfig,
+  getSiteConfig,
+  isVercelAnalyticsEnabled,
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_TITLE,
+  SITE_URL,
+} from '@/lib/site';
 import './globals.css';
 
 export function generateMetadata(): Metadata {
@@ -115,6 +125,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </footer>
 
         {analytics ? <script defer data-domain={analytics.domain} src={analytics.scriptUrl} /> : null}
+        {isVercelAnalyticsEnabled() ? <Analytics /> : null}
       </body>
     </html>
   );

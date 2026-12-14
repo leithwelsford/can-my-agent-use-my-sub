@@ -1,0 +1,17 @@
+# SAMPLE DATA. Fictional provider, plan and harness; not a real claim about any product.
+name: Acme AI
+url: https://example.com/acme-ai
+plans:
+  - id: plus
+    name: Acme Plus
+    price_usd_month: 20
+    billing_notes: Sample plan. Billed monthly; usage limits reset every five hours.
+    api_equivalent_models:
+      - acme-small-1
+  - id: max
+    name: Acme Max
+    price_usd_month: 200
+    billing_notes: Sample plan. Twenty times the Plus limits.
+    api_equivalent_models:
+      - acme-large-1
+      - acme-small-1

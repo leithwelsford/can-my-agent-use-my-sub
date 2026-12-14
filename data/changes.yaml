@@ -1,0 +1,58 @@
+- date: "2026-12-09"
+  title: Google opens Ultra plans to seven third-party coding agents
+  summary: Google started a fixed pilot that lets personal Google AI Ultra subscribers use their plan in Amp, fx, Hermes Agent, omp, OpenClaw, OpenCode and Pi until January 9, 2027. Reusing an Antigravity login elsewhere stays against the rules.
+  provider: google
+  plans:
+  - ultra-5x
+  - ultra-20x
+  harnesses:
+  - amp
+  - fx
+  - hermes
+  - omp
+  - openclaw
+  - opencode
+  - pi
+  source_url: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
+- date: "2026-11-04"
+  title: OpenAI's Sign in with ChatGPT terms take effect
+  summary: OpenAI's terms for apps that let users bring their ChatGPT plan took effect. Tokens must stay on the user's own machine and one subscription cannot serve other people.
+  provider: openai
+  source_url: https://openai.com/policies/sign-in-with-chatgpt-terms/
+- date: "2026-10-07"
+  title: Claude Max and Ultra get monthly API credits
+  summary: Claude Max, Ultra and Team plans now include monthly API credits for the Claude API, and for the Agent SDK and claude -p when run with an API key. Signed-in Agent SDK and claude -p usage still draws from plan limits.
+  provider: anthropic
+  plans:
+  - max
+  - ultra
+  source_url: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan
+- date: "2026-06-18"
+  title: Gemini CLI plan users move to Antigravity CLI
+  summary: Google says Google AI Pro and Ultra subscribers moved from Gemini CLI to Antigravity CLI.
+  provider: google
+  plans:
+  - ai-pro
+  - ultra-5x
+  - ultra-20x
+  harnesses:
+  - antigravity
+  source_url: https://raw.githubusercontent.com/google-gemini/gemini-cli/main/README.md
+- date: "2026-06-15"
+  title: Anthropic pauses its Agent SDK billing change
+  summary: Anthropic paused its announced change to Agent SDK usage. Agent SDK, claude -p and third-party app usage still draw from subscription limits.
+  provider: anthropic
+  plans:
+  - pro
+  - max
+  - ultra
+  harnesses:
+  - claude-agent-sdk
+  source_url: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan
+- date: "2026-05-15"
+  title: xAI lets Grok subscribers use Hermes Agent
+  summary: xAI announced that a Grok subscription can be used directly inside Hermes Agent, on every tier.
+  provider: spacexsi
+  harnesses:
+  - hermes
+  source_url: https://grok.com/news/grok-hermes

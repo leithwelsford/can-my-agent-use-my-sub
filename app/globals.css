@@ -1,0 +1,15 @@
+@import 'tailwindcss';
+
+:root {
+  color-scheme: light dark;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* Lock page scroll while the cell drawer (a modal <dialog>) is open. */
+html:has(dialog[open]) {
+  overflow: hidden;
+}

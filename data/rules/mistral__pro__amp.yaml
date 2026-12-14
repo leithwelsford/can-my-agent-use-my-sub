@@ -1,0 +1,12 @@
+status: api-only
+sign_in_method: api-key
+summary: Amp cannot use a Le Chat Pro plan, but it can reach Mistral's API with your own key through a Custom URL connection.
+how_to: Add a Custom URL connection in Amp's Model Routing with Mistral's API endpoint and your Mistral API key.
+sources:
+- url: https://ampcode.com/docs/markdown/customize/model-routing
+  quote: any OpenAI- or Anthropic-compatible endpoint through a Custom URL connection
+  retrieved: "2026-12-12"
+- url: https://ampcode.com/docs/markdown/customize/model-routing
+  quote: Amp understands the limit fields that OpenRouter, Anthropic, Groq, Mistral, vLLM, and models.dev use
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

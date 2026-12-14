@@ -1,0 +1,9 @@
+status: allowed
+sign_in_method: oauth
+summary: Grok Build (formerly Cursor) is included in every paid X Subscription plan, from a weekly usage pool shared with the Grok apps.
+how_to: Sign in to Grok Build with the account that holds The X Subscription.
+sources:
+- url: https://grok.com/help/models-and-usage/usage-limits
+  quote: every paid plan includes one weekly pool of usage for Grok Build models (Grok 4.7, Grok 4.6, Grok 4.5, and Composer 2.5), shared across Grok Build, Grok Bot, and the Grok apps.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

@@ -1,0 +1,13 @@
+status: allowed
+sign_in_method: oauth
+summary: xAI announced that a Grok subscription can be used directly inside Hermes Agent on every tier.
+how_to: In Hermes, run hermes model and choose xAI (Grok), then sign in with your Grok account.
+ban_risk_notes: The announcement is dated 15 May 2026, before The X Subscription replaced SuperGrok; it does not name the current plan names. Hermes's own guide notes some tiers have seen HTTP 403 errors.
+sources:
+- url: https://grok.com/news/grok-hermes
+  quote: Starting today, you can use your Grok subscription directly inside Hermes Agent.
+  retrieved: "2026-12-12"
+- url: https://grok.com/news/grok-hermes
+  quote: Connecting Grok to your Hermes agent is available on every tier.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

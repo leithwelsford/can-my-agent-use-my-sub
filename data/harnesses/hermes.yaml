@@ -1,0 +1,7 @@
+name: Hermes Agent
+url: https://hermesagent.com
+open_source: true
+repo_url: https://github.com/NousResearch/hermes-agent
+sign_in_methods:
+- oauth
+- api-key

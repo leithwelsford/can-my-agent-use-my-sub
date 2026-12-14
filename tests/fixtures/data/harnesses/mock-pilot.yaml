@@ -1,0 +1,7 @@
+# SAMPLE DATA. Fictional provider, plan and harness; not a real claim about any product.
+name: MockPilot
+url: https://example.com/mock-pilot
+open_source: false
+sign_in_methods:
+  - oauth
+  - api-key

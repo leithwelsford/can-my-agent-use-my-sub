@@ -1,0 +1,8 @@
+# SAMPLE DATA. Fictional provider, plan and harness; not a real claim about any product.
+name: SampleSDK Runner
+url: https://example.com/sample-sdk
+open_source: true
+repo_url: https://example.com/sample-sdk/repo
+sign_in_methods:
+  - official-sdk
+  - api-key

@@ -1,0 +1,16 @@
+status: allowed
+sign_in_method: cli-login-reuse
+summary: OpenCode can use your plan by driving the official Claude Code program you signed in to yourself; Anthropic says third-party app usage still draws from plan limits.
+how_to: Install Claude Code and sign in with your Claude account, then choose the Claude Code / Claude CLI option in OpenCode. Do not use any option that asks OpenCode to log you in to Claude itself.
+ban_risk_notes: Anthropic says advertised plan limits "assume ordinary, individual usage of Claude Code and the Agent SDK" and that it "reserves the right to take measures to enforce these restrictions and may do so without prior notice." Keep it to your own, interactive-scale use. This rests on reading Anthropic's two statements together; Anthropic has not named this app.
+sources:
+- url: https://code.claude.com/docs/en/legal-and-compliance
+  quote: Nor does it prevent an end user from signing in to the unmodified Claude Code binary with their own Claude subscription
+  retrieved: "2026-12-12"
+- url: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan
+  quote: 'For now, nothing has changed: Claude Agent SDK, claude -p, and third-party app usage still draw from your subscription limits.'
+  retrieved: "2026-12-12"
+- url: https://opencode.ai/docs/claude-agent
+  quote: Use your Claude plan or another Claude Code login. Claude Agent runs Claude Code on your machine, so install Claude Code 2.1.248 or later and sign in first.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

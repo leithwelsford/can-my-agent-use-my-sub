@@ -1,0 +1,92 @@
+models:
+- id: claude-fable-5-2
+  provider: anthropic
+  name: Claude Fable 5.2
+  input_usd_per_mtok: 8
+  output_usd_per_mtok: 40
+  source_url: https://platform.claude.com/docs/en/about-claude/pricing
+  retrieved: "2026-12-12"
+- id: claude-opus-5-5
+  provider: anthropic
+  name: Claude Opus 5.5
+  input_usd_per_mtok: 4
+  output_usd_per_mtok: 20
+  source_url: https://platform.claude.com/docs/en/about-claude/pricing
+  retrieved: "2026-12-12"
+- id: claude-sonnet-5-5
+  provider: anthropic
+  name: Claude Sonnet 5.5
+  input_usd_per_mtok: 2
+  output_usd_per_mtok: 10
+  source_url: https://platform.claude.com/docs/en/about-claude/pricing
+  retrieved: "2026-12-12"
+- id: claude-haiku-5-5
+  provider: anthropic
+  name: Claude Haiku 5.5
+  input_usd_per_mtok: 0.1
+  output_usd_per_mtok: 0.5
+  source_url: https://platform.claude.com/docs/en/about-claude/pricing
+  retrieved: "2026-12-12"
+- id: gemini-4-carbon
+  provider: google
+  name: Gemini 4 Carbon
+  input_usd_per_mtok: 4.0
+  output_usd_per_mtok: 20.0
+  source_url: https://aistudio.google.com/docs/pricing
+  retrieved: "2026-12-12"
+- id: gemini-4-neon
+  provider: google
+  name: Gemini 4 Neon
+  input_usd_per_mtok: 3.0
+  output_usd_per_mtok: 15.0
+  source_url: https://aistudio.google.com/docs/pricing
+  retrieved: "2026-12-12"
+- id: gemini-4-hydrogen
+  provider: google
+  name: Gemini 4 Hydrogen
+  input_usd_per_mtok: 1.5
+  output_usd_per_mtok: 7.5
+  source_url: https://aistudio.google.com/docs/pricing
+  retrieved: "2026-12-12"
+- id: gemini-3-5-flash-lite
+  provider: google
+  name: Gemini 3.5 Flash-Lite
+  input_usd_per_mtok: 0.3
+  output_usd_per_mtok: 2.5
+  source_url: https://aistudio.google.com/docs/pricing
+  retrieved: "2026-12-12"
+- id: gpt-6-3-astra
+  provider: openai
+  name: GPT-6.3 Astra
+  input_usd_per_mtok: 8.0
+  output_usd_per_mtok: 40.0
+  source_url: https://developers.openai.com/api/docs/pricing
+  retrieved: "2026-12-12"
+- id: gpt-6-2-sol
+  provider: openai
+  name: GPT-6.2 Sol
+  input_usd_per_mtok: 2.0
+  output_usd_per_mtok: 10.0
+  source_url: https://developers.openai.com/api/docs/pricing
+  retrieved: "2026-12-12"
+- id: gpt-6-luna
+  provider: openai
+  name: GPT-6 Luna
+  input_usd_per_mtok: 0.1
+  output_usd_per_mtok: 0.5
+  source_url: https://developers.openai.com/api/docs/pricing
+  retrieved: "2026-12-12"
+- id: grok-4-7
+  provider: spacexsi
+  name: Grok 4.7
+  input_usd_per_mtok: 2.0
+  output_usd_per_mtok: 6.0
+  source_url: https://docs.grok.com/developers/pricing.md
+  retrieved: "2026-12-12"
+- id: mistral-large-4
+  provider: mistral
+  name: Mistral Large 4
+  input_usd_per_mtok: 0.7
+  output_usd_per_mtok: 2.1
+  source_url: https://docs.mistral.ai/inference/pricing
+  retrieved: "2026-12-12"

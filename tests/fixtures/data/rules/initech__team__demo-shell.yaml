@@ -1,0 +1,9 @@
+# SAMPLE DATA. Fictional provider, plan and harness; not a real claim about any product.
+status: not-supported
+sign_in_method: none
+summary: "Sample rule: DemoShell has no Initech sign-in, so Initech Team cannot be used in it."
+sources:
+  - url: https://example.com/demo-shell/docs/providers
+    quote: 'Sample quote, not a real policy: "Supported providers: Acme AI and Globex Models."'
+    retrieved: 2026-12-08
+last_verified: 2026-12-08

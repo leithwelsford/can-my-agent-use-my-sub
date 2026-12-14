@@ -1,0 +1,5 @@
+name: Google Antigravity
+url: https://antigravity.google/
+open_source: false
+sign_in_methods:
+- oauth

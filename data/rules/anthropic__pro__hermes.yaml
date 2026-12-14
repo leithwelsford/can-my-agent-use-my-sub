@@ -1,0 +1,11 @@
+status: not-supported
+sign_in_method: none
+summary: Hermes Agent's own docs say Claude Pro subscribers cannot use its Claude account login, which only works on Claude Max with purchased extra usage. Use an Anthropic API key in Hermes instead.
+sources:
+- url: https://hermesagent.com/docs/integrations/providers
+  quote: Claude Pro subscribers cannot use this path.
+  retrieved: "2026-12-13"
+- url: https://hermesagent.com/docs/integrations/providers
+  quote: It only works if you're on a Claude Max plan and have purchased extra usage credits
+  retrieved: "2026-12-13"
+last_verified: "2026-12-13"

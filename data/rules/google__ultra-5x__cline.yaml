@@ -1,0 +1,12 @@
+status: prohibited
+sign_in_method: none
+summary: Cline is not on Google's list of eligible apps, and Google says using unlisted apps with the Ultra plan breaks its terms.
+ban_risk_notes: Google says this "may result in permanent loss of access to this feature." Use a Gemini API key instead.
+sources:
+- url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
+  quote: Only connect your Google AI Ultra plan to the officially listed eligible apps on this page (Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi).
+  retrieved: "2026-12-12"
+- url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
+  quote: Using unlisted apps, unofficial plugins, or proxies violates our Terms of Service and may result in permanent loss of access to this feature.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

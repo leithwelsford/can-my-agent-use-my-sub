@@ -1,0 +1,11 @@
+# SAMPLE DATA. Fictional provider, plan and harness; not a real claim about any product.
+status: grey
+sign_in_method: cli-login-reuse
+summary: "Sample rule: Globex Models has made no statement about DemoShell; it works today but could stop."
+ban_risk_notes: "Sample note: no reported bans, but nothing in the terms protects this use either."
+sources:
+  - url: https://example.com/globex/terms
+    quote: 'Sample quote, not a real policy: "These terms do not address use of the service through
+      third-party clients."'
+    retrieved: 2026-12-08
+last_verified: 2026-12-04

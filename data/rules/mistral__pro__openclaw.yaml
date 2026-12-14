@@ -1,0 +1,9 @@
+status: api-only
+sign_in_method: api-key
+summary: OpenClaw cannot use a Le Chat Pro plan; it connects to Mistral with a Mistral API key, billed separately.
+how_to: Run openclaw onboard --auth-choice mistral-api-key and enter your Mistral API key.
+sources:
+- url: https://raw.githubusercontent.com/openclaw/openclaw/main/docs/providers/mistral.md
+  quote: openclaw onboard --auth-choice mistral-api-key
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

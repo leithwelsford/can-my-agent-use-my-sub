@@ -1,0 +1,29 @@
+name: Anthropic
+url: https://claude.com/pricing
+plans:
+- id: pro
+  name: Claude Pro
+  price_usd_month: 20
+  billing_notes: $20 if billed monthly; $17 per month with the annual subscription discount ($200 billed up front). Web price before tax; mobile app pricing may vary. Fable models are not in the plan limits and run on usage credits.
+  api_equivalent_models:
+  - claude-opus-5-5
+  - claude-sonnet-5-5
+  - claude-haiku-5-5
+- id: max
+  name: Claude Max
+  price_usd_month: 100
+  billing_notes: $100 per month, 5x Pro usage. Web price before tax. Includes $100 a month in API credits for the Claude Platform, which do not apply to interactive Claude Code.
+  api_equivalent_models:
+  - claude-fable-5-2
+  - claude-opus-5-5
+  - claude-sonnet-5-5
+  - claude-haiku-5-5
+- id: ultra
+  name: Claude Ultra
+  price_usd_month: 200
+  billing_notes: $200 per month, monthly billing only, 10x Pro usage every week. Formerly called Max 20x. Web price before tax. Includes $200 a month in API credits for the Claude Platform, which do not apply to interactive Claude Code.
+  api_equivalent_models:
+  - claude-fable-5-2
+  - claude-opus-5-5
+  - claude-sonnet-5-5
+  - claude-haiku-5-5

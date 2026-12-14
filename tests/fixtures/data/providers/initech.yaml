@@ -1,0 +1,9 @@
+# SAMPLE DATA. Fictional provider, plan and harness; not a real claim about any product.
+name: Initech Labs
+url: https://example.com/initech
+plans:
+  - id: team
+    name: Initech Team
+    price_usd_month: 40
+    billing_notes: Sample plan. Price is per seat.
+    api_equivalent_models: []

@@ -1,0 +1,13 @@
+# Site-wide settings that are not data about providers or harnesses.
+
+# Address for sponsor enquiries and emailed "report a change" submissions.
+# Leave empty to show no email address: reports then go through GitHub only and
+# sponsor enquiries go to the X account below.
+contact_email: ""
+
+# Repository that "report a change" opens a prefilled issue on.
+github_repo: leithwelsford/can-my-agent-use-my-sub
+
+# X handle (without @) credited in Twitter card tags and, when there is no
+# contact email, linked for sponsor enquiries. Leave empty to omit.
+x_handle: leithwelsford

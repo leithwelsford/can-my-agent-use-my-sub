@@ -1,0 +1,11 @@
+status: unknown
+sign_in_method: none
+summary: 'Checked OpenCode''s providers page: it mentions xAI models but describes no Grok subscription sign-in, and SpaceXSI has published nothing about OpenCode.'
+sources:
+- url: https://opencode.ai/docs/providers/
+  quote: For most providers, connect an account first, then select a model.
+  retrieved: "2026-12-12"
+- url: https://grok.com/news/grok-hermes
+  quote: Starting today, you can use your Grok subscription directly inside Hermes Agent.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

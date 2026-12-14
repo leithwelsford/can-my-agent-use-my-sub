@@ -1,0 +1,16 @@
+status: allowed
+sign_in_method: oauth
+summary: OpenAI lets open-source apps use your ChatGPT plan through Sign in with ChatGPT, and OpenCode offers that sign-in.
+how_to: Run /connect, choose OpenAI, then Sign in with ChatGPT (not a legacy Codex sign-in method).
+ban_risk_notes: 'OpenAI''s terms say the plan must serve only you: no sharing one subscription between people, and requests must come from your own machine or a remote runtime only you control.'
+sources:
+- url: https://developers.openai.com/siwc/token-sharing-open-source
+  quote: In addition to identity scopes, your open-source app can request permission to use the user’s ChatGPT plan for eligible Responses API requests.
+  retrieved: "2026-12-12"
+- url: https://openai.com/policies/sign-in-with-chatgpt-terms/
+  quote: Any persistent storage of Authentication Tokens must be local and under the user’s control, not in a remote or managed environment.
+  retrieved: "2026-12-12"
+- url: https://opencode.ai/docs/providers/
+  quote: Use a ChatGPT Plus or Pro plan instead of an OpenAI API key. Connect OpenAI, then choose Sign in with ChatGPT
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

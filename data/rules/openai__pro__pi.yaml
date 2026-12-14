@@ -1,0 +1,16 @@
+status: allowed
+sign_in_method: oauth
+summary: OpenAI lets open-source apps use your ChatGPT plan through Sign in with ChatGPT, and Pi offers that sign-in.
+how_to: Run /login openai and choose Sign in with ChatGPT (not the separate Codex sign-in).
+ban_risk_notes: 'OpenAI''s terms say the plan must serve only you: no sharing one subscription between people, and requests must come from your own machine or a remote runtime only you control.'
+sources:
+- url: https://developers.openai.com/siwc/token-sharing-open-source
+  quote: In addition to identity scopes, your open-source app can request permission to use the user’s ChatGPT plan for eligible Responses API requests.
+  retrieved: "2026-12-12"
+- url: https://openai.com/policies/sign-in-with-chatgpt-terms/
+  quote: Any persistent storage of Authentication Tokens must be local and under the user’s control, not in a remote or managed environment.
+  retrieved: "2026-12-12"
+- url: https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/docs/subscriptions.md
+  quote: 'Sign in with ChatGPT (`openai`): run `/login openai` and choose **Sign in with ChatGPT**. Pi uses the OpenAI API models on your ChatGPT plan. Works with the Go, Plus, Pro and Business plans.'
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

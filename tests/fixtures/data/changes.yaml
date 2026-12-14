@@ -1,0 +1,35 @@
+# SAMPLE DATA. Fictional provider, plan and harness; not a real claim about any product.
+- date: 2026-12-09
+  title: Globex starts a third-party pilot for Ultra
+  summary: "Sample change: Globex Ultra can be used in ExampleCode, DemoShell and SampleSDK Runner
+    until 31 January 2027."
+  provider: globex
+  plans:
+    - ultra
+  harnesses:
+    - example-code
+    - demo-shell
+    - sample-sdk
+  source_url: https://example.com/globex/pilot
+- date: 2026-12-06
+  title: Acme moves DemoShell to extra usage
+  summary: "Sample change: DemoShell now draws on paid extra usage instead of Acme plan limits."
+  provider: acme-ai
+  plans:
+    - plus
+    - max
+  harnesses:
+    - demo-shell
+  source_url: https://example.com/acme-ai/third-party-apps
+- date: 2026-11-20
+  title: Globex bans MockPilot sign-in
+  summary: "Sample change: the Globex terms now forbid using subscription credentials in MockPilot."
+  provider: globex
+  harnesses:
+    - mock-pilot
+  source_url: https://example.com/globex/terms#third-party
+- date: 2026-11-02
+  title: Initech publishes its supported apps list
+  summary: "Sample change: Initech Team is officially supported in ExampleCode."
+  provider: initech
+  source_url: https://example.com/initech/supported-apps

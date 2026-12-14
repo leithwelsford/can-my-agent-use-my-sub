@@ -1,0 +1,9 @@
+status: api-only
+sign_in_method: api-key
+summary: Cline cannot use a Le Chat Pro plan; it connects to Mistral with a Mistral API key, billed separately.
+how_to: Choose Mistral as Cline's API provider and paste your Mistral API key.
+sources:
+- url: https://raw.githubusercontent.com/cline/cline/main/docs/provider-config/other-30-plus-providers.mdx
+  quote: Generate an API key. 3. In Cline, choose **Mistral** and paste the key.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

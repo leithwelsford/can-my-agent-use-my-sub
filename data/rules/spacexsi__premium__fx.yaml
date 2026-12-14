@@ -1,0 +1,11 @@
+status: grey
+sign_in_method: oauth
+summary: fx offers a Grok subscription sign-in, but SpaceXSI has published nothing about using plans in fx; it has only announced Hermes Agent.
+sources:
+- url: https://raw.githubusercontent.com/vercel-labs/fx/main/README.md
+  quote: 'fx login grok # Grok subscription'
+  retrieved: "2026-12-12"
+- url: https://grok.com/news/grok-hermes
+  quote: Starting today, you can use your Grok subscription directly inside Hermes Agent.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

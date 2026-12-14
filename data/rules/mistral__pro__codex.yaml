@@ -1,0 +1,12 @@
+status: api-only
+sign_in_method: api-key
+summary: Codex cannot use a Mistral plan, but its docs show how to add Mistral as a custom provider with a Mistral API key.
+how_to: Add a [model_providers.mistral] entry with base_url https://api.mistral.ai/v1 and env_key MISTRAL_API_KEY to ~/.codex/config.toml, then set model_provider.
+sources:
+- url: https://learn.chatgpt.com/docs/config-file/config-advanced
+  quote: Define more providers and point model_provider at them
+  retrieved: "2026-12-12"
+- url: https://learn.chatgpt.com/docs/config-file/config-advanced
+  quote: '[model_providers.mistral] name = "Mistral" base_url = "https://api.mistral.ai/v1" env_key = "MISTRAL_API_KEY"'
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

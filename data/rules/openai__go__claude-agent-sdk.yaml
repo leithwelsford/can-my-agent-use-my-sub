@@ -1,0 +1,14 @@
+status: not-supported
+sign_in_method: none
+summary: The Claude Agent SDK authenticates with a Claude Console API key, a Claude login, or a cloud provider for Claude models, so a ChatGPT plan cannot be used.
+sources:
+- url: https://code.claude.com/docs/en/agent-sdk/quickstart
+  quote: Get an API key from the Claude Console, then set it as an environment variable in the shell where you’ll run your agent
+  retrieved: "2026-12-12"
+- url: https://code.claude.com/docs/en/agent-sdk/quickstart
+  quote: 'The SDK also supports authentication via third-party API providers: Amazon Bedrock'
+  retrieved: "2026-12-12"
+- url: https://code.claude.com/docs/en/llm-gateway
+  quote: Anthropic doesn’t endorse, maintain, or audit third-party gateway products, and doesn’t support routing Claude Code to non-Claude models through any gateway.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

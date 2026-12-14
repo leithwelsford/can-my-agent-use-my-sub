@@ -1,0 +1,8 @@
+status: unknown
+sign_in_method: none
+summary: 'Checked fx''s authentication docs: fx signs in to Vercel AI Gateway, Google, Codex or Grok, or a custom OpenAI-compatible endpoint, and does not mention Claude plans.'
+sources:
+- url: https://fx.sh/docs/getting-started/authentication.md
+  quote: Open fx and run `/provider` to choose where fx sends model requests and how you connect.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

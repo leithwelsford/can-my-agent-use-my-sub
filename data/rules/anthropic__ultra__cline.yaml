@@ -1,0 +1,16 @@
+status: allowed
+sign_in_method: cli-login-reuse
+summary: Cline can use your plan by driving the official Claude Code program you signed in to yourself; Anthropic says third-party app usage still draws from plan limits.
+how_to: Install Claude Code and sign in with your Claude account, then choose the Claude Code / Claude CLI option in Cline. Do not use any option that asks Cline to log you in to Claude itself.
+ban_risk_notes: Anthropic says advertised plan limits "assume ordinary, individual usage of Claude Code and the Agent SDK" and that it "reserves the right to take measures to enforce these restrictions and may do so without prior notice." Keep it to your own, interactive-scale use. This rests on reading Anthropic's two statements together; Anthropic has not named this app.
+sources:
+- url: https://code.claude.com/docs/en/legal-and-compliance
+  quote: Nor does it prevent an end user from signing in to the unmodified Claude Code binary with their own Claude subscription
+  retrieved: "2026-12-12"
+- url: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan
+  quote: 'For now, nothing has changed: Claude Agent SDK, claude -p, and third-party app usage still draw from your subscription limits.'
+  retrieved: "2026-12-12"
+- url: https://raw.githubusercontent.com/cline/cline/main/docs/provider-config/anthropic.mdx
+  quote: Use your Claude Max/Pro subscription through the Claude CLI.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

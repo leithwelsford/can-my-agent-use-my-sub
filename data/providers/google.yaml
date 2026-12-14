@@ -1,0 +1,26 @@
+name: Google
+url: https://one.google.com/about/google-ai-plans/
+plans:
+- id: ai-pro
+  name: Google AI Pro
+  price_usd_month: 19.99
+  billing_notes: $19.99 per month (US price shown on the Google One plans page; it is filled in by script and varies by country). Includes expanded rate limits in Google Antigravity. Not eligible for the third-party agent pilot.
+  api_equivalent_models: []
+- id: ultra-5x
+  name: Google AI Ultra 5x
+  price_usd_month: 99.99
+  billing_notes: $99.99 per month (US price shown on the Google One plans page; varies by country). The lower of the two Google AI Ultra tiers. Includes the third-party agent pilot through January 9, 2027, for personal accounts only.
+  api_equivalent_models:
+  - gemini-4-carbon
+  - gemini-4-neon
+  - gemini-4-hydrogen
+  - gemini-3-5-flash-lite
+- id: ultra-20x
+  name: Google AI Ultra 20x
+  price_usd_month: 199.99
+  billing_notes: $199.99 per month (US price shown on the Google One plans page; varies by country). The higher Google AI Ultra tier, with the highest third-party agent pilot allowance, through January 9, 2027, for personal accounts only.
+  api_equivalent_models:
+  - gemini-4-carbon
+  - gemini-4-neon
+  - gemini-4-hydrogen
+  - gemini-3-5-flash-lite

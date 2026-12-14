@@ -1,0 +1,12 @@
+status: api-only
+sign_in_method: api-key
+summary: Google AI Pro is not part of Google's pilot, and Cline connects to Gemini with a Gemini API key from Google AI Studio, billed separately.
+how_to: Create a key at aistudio.google.com/apikey, choose Google Gemini as Cline's API provider and paste it.
+sources:
+- url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
+  quote: This pilot is available only to personal Google AI Ultra subscribers.
+  retrieved: "2026-12-12"
+- url: https://raw.githubusercontent.com/cline/cline/main/docs/provider-config/google-gemini.mdx
+  quote: Paste your Google AI API key into the "Gemini API Key" field.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

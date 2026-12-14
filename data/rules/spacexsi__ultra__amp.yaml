@@ -1,0 +1,12 @@
+status: grey
+sign_in_method: oauth
+summary: Amp can connect a Grok subscription (its docs say X Premium+ or SuperGrok), but SpaceXSI has only announced Hermes Agent, not Amp.
+ban_risk_notes: Amp sends model requests from its own servers, not from your machine.
+sources:
+- url: https://ampcode.com/docs/markdown/customize/model-routing
+  quote: such as a ChatGPT or 𝕏 Premium+/SuperGrok subscription. You sign in through your browser, and usage counts against the plan's limits.
+  retrieved: "2026-12-12"
+- url: https://grok.com/news/grok-hermes
+  quote: Starting today, you can use your Grok subscription directly inside Hermes Agent.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

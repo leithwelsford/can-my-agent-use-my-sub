@@ -1,0 +1,30 @@
+# SAMPLE DATA. Fictional provider, plan and harness; not a real claim about any product.
+models:
+  - id: acme-large-1
+    provider: acme-ai
+    name: Acme Large 1
+    input_usd_per_mtok: 5
+    output_usd_per_mtok: 25
+    source_url: https://example.com/acme-ai/pricing
+    retrieved: 2026-12-08
+  - id: acme-small-1
+    provider: acme-ai
+    name: Acme Small 1
+    input_usd_per_mtok: 1
+    output_usd_per_mtok: 5
+    source_url: https://example.com/acme-ai/pricing
+    retrieved: 2026-12-08
+  - id: globex-g3-pro
+    provider: globex
+    name: Globex G3 Pro
+    input_usd_per_mtok: 2.5
+    output_usd_per_mtok: 15
+    source_url: https://example.com/globex/pricing
+    retrieved: 2026-12-08
+  - id: globex-g2.5-flash
+    provider: globex
+    name: Globex G2.5 Flash
+    input_usd_per_mtok: 0.3
+    output_usd_per_mtok: 2.5
+    source_url: https://example.com/globex/pricing
+    retrieved: 2026-12-08

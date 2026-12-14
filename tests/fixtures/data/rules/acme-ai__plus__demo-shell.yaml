@@ -1,0 +1,13 @@
+# SAMPLE DATA. Fictional provider, plan and harness; not a real claim about any product.
+status: extra-usage
+sign_in_method: cli-login-reuse
+summary: "Sample rule: DemoShell works with Acme Plus but draws on paid extra usage, not the plan limits."
+how_to: "Sample steps: turn on extra usage in your Acme AI billing settings, then run the DemoShell
+  login command."
+ban_risk_notes: "Sample note: tools that store your login outside the official client carry more risk."
+sources:
+  - url: https://example.com/acme-ai/third-party-apps
+    quote: 'Sample quote, not a real policy: "Third-party apps draw on extra usage rather than your plan
+      limits."'
+    retrieved: 2026-12-08
+last_verified: 2026-12-06

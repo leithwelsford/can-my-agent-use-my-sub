@@ -1,0 +1,8 @@
+status: unknown
+sign_in_method: none
+summary: 'Checked Hermes Agent''s providers page: it lists no Mistral provider or Mistral sign-in; Mistral appears only as a local model family.'
+sources:
+- url: https://hermesagent.com/docs/integrations/providers
+  quote: 'Native tool calling support (best performance): Llama 3.x, Qwen 2.5 (including Coder), Hermes 2/3, Mistral, DeepSeek, Functionary.'
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

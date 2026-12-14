@@ -1,0 +1,7 @@
+name: omp (oh-my-pi)
+url: https://omp.sh
+open_source: true
+repo_url: https://github.com/can1357/oh-my-pi
+sign_in_methods:
+- oauth
+- api-key

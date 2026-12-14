@@ -1,0 +1,11 @@
+status: unknown
+sign_in_method: none
+summary: 'Checked Mistral Vibe''s API key and configuration docs: sign-in is for Mistral accounts, and other OpenAI-compatible providers can be added with their own API key, but the docs do not mention Google AI plans.'
+sources:
+- url: https://docs.mistral.ai/vibe/code/cli/api-keys-profiles
+  quote: Browser-based sign-in is enabled by default when your config targets a model with a Mistral provider.
+  retrieved: "2026-12-12"
+- url: https://docs.mistral.ai/vibe/code/cli/api-keys-profiles
+  quote: Use this to switch between, for example, a Mistral key for production work and a key from another OpenAI-compatible provider for experiments.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

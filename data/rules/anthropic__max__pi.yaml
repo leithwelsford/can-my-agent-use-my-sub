@@ -1,0 +1,11 @@
+status: unknown
+sign_in_method: none
+summary: Checked Pi's subscriptions doc, which does not list a Claude plan; Pi's AI library accepts an ANTHROPIC_OAUTH_TOKEN, but neither Pi nor Anthropic says where it comes from or whether a Claude plan may be used this way.
+sources:
+- url: https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/docs/subscriptions.md
+  quote: Each provider decides which plans include API use, which models you get, and how much. Check the provider's own terms.
+  retrieved: "2026-12-12"
+- url: https://raw.githubusercontent.com/badlogic/pi-mono/main/packages/ai/README.md
+  quote: '| Anthropic | `ANTHROPIC_API_KEY` or `ANTHROPIC_OAUTH_TOKEN` |'
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

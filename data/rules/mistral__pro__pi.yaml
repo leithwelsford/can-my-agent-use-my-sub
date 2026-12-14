@@ -1,0 +1,9 @@
+status: api-only
+sign_in_method: api-key
+summary: Pi cannot use a Le Chat Pro plan; it connects to Mistral with a Mistral API key, billed separately.
+how_to: Set MISTRAL_API_KEY, or add the key with /login.
+sources:
+- url: https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/docs/providers.md
+  quote: '| Mistral | `MISTRAL_API_KEY` |'
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

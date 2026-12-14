@@ -1,0 +1,13 @@
+status: allowed
+sign_in_method: oauth
+summary: Google Antigravity is Google's own agent app, and its usage limits come with the plan.
+how_to: Install Google Antigravity and sign in with the Google account that holds the plan.
+ban_risk_notes: 'Use the plan only inside the official Antigravity runtime: Antigravity''s terms forbid using its OAuth tokens or entitlements in third-party software.'
+sources:
+- url: https://one.google.com/about/google-ai-plans/
+  quote: Higher rate limits in Google Antigravity
+  retrieved: "2026-12-12"
+- url: https://antigravity.google/terms
+  quote: using entitlements or credentials (such as OAuth tokens) provided by the Antigravity service directly within third-party software, tools, or services outside the official Antigravity runtime
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

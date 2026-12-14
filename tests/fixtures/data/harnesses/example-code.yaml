@@ -1,0 +1,8 @@
+# SAMPLE DATA. Fictional provider, plan and harness; not a real claim about any product.
+name: ExampleCode
+url: https://example.com/example-code
+open_source: true
+repo_url: https://example.com/example-code/repo
+sign_in_methods:
+  - oauth
+  - api-key

@@ -1,0 +1,12 @@
+status: allowed
+sign_in_method: oauth
+summary: Codex is OpenAI's own coding agent and is included in every ChatGPT plan, with limits that vary by plan.
+how_to: Run codex in your project directory and sign in with your ChatGPT account.
+sources:
+- url: https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan
+  quote: Codex is included across ChatGPT plans, including Free and Go. Usage limits vary by plan.
+  retrieved: "2026-12-12"
+- url: https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan
+  quote: Codex CLI lets you work with code from your terminal. Open your project directory, run codex, and sign in with your ChatGPT account when prompted.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

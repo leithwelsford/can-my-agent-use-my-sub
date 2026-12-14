@@ -1,0 +1,7 @@
+name: Claude Agent SDK
+url: https://code.claude.com/docs/en/agent-sdk/overview
+open_source: false
+repo_url: https://github.com/anthropics/claude-agent-sdk-typescript
+sign_in_methods:
+- official-sdk
+- api-key

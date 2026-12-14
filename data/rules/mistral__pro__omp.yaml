@@ -1,0 +1,9 @@
+status: api-only
+sign_in_method: api-key
+summary: omp (oh-my-pi) cannot use a Le Chat Pro plan; it connects to Mistral with a Mistral API key, billed separately.
+how_to: Set MISTRAL_API_KEY in your environment.
+sources:
+- url: https://raw.githubusercontent.com/can1357/oh-my-pi/main/docs/providers.md
+  quote: '| `mistral` | `MISTRAL_API_KEY` |'
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

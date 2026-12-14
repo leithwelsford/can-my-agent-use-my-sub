@@ -1,0 +1,15 @@
+status: grey
+sign_in_method: oauth
+summary: omp offers its own Claude account login. Anthropic allows third-party apps to offer Claude login only when it has approved them, and has not said publicly whether omp is approved.
+ban_risk_notes: If omp is not approved, this is the kind of use Anthropic says it "reserves the right to take measures to enforce" against, and it "may do so without prior notice." An Anthropic API key in omp avoids the question.
+sources:
+- url: https://code.claude.com/docs/en/legal-and-compliance
+  quote: Anthropic does not permit third-party developers to offer Claude.ai login into their own applications, or to route requests through Free, Pro, Max, or Ultra plan credentials on behalf of their users.
+  retrieved: "2026-12-13"
+- url: https://code.claude.com/docs/en/agent-sdk/overview
+  quote: Unless previously approved, Anthropic does not allow third party developers to offer claude.ai login or rate limits for their products, including agents built on the Claude Agent SDK.
+  retrieved: "2026-12-13"
+- url: https://raw.githubusercontent.com/can1357/oh-my-pi/main/README.md
+  quote: Anthropic `oauth`
+  retrieved: "2026-12-13"
+last_verified: "2026-12-13"

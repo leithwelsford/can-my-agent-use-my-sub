@@ -1,0 +1,8 @@
+name: Cline
+url: https://cline.bot
+open_source: true
+repo_url: https://github.com/cline/cline
+sign_in_methods:
+- oauth
+- cli-login-reuse
+- api-key

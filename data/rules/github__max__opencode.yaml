@@ -1,0 +1,11 @@
+status: grey
+sign_in_method: oauth
+summary: OpenCode can sign in to GitHub Copilot, but GitHub has published no rule allowing or banning it. GitHub's usage metrics docs do name OpenCode as a tool that uses Copilot as a model provider.
+sources:
+- url: https://opencode.ai/docs/providers/
+  quote: GitHub Copilot supports device OAuth rather than manual API-key entry.
+  retrieved: "2026-12-12"
+- url: https://docs.github.com/en/copilot/reference/copilot-usage-metrics/metrics-api-fields
+  quote: These metrics are counted server-side, so they include tools that use Copilot as a model provider even when those tools send no editor telemetry, such as OpenCode.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

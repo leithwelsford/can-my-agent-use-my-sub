@@ -1,0 +1,8 @@
+status: unknown
+sign_in_method: none
+summary: 'Checked OpenCode''s providers page: Sign in with ChatGPT is described for Plus and Pro plans only, and Go is not mentioned.'
+sources:
+- url: https://opencode.ai/docs/providers/
+  quote: Use a ChatGPT Plus or Pro plan instead of an OpenAI API key.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

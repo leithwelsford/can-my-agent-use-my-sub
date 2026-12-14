@@ -1,0 +1,11 @@
+status: grey
+sign_in_method: oauth
+summary: Cline signs in to your ChatGPT plan through the Codex login; OpenAI publishes rules for Sign in with ChatGPT but says nothing about other apps reusing the Codex login.
+sources:
+- url: https://developers.openai.com/siwc/token-sharing-open-source
+  quote: In addition to identity scopes, your open-source app can request permission to use the user’s ChatGPT plan for eligible Responses API requests.
+  retrieved: "2026-12-12"
+- url: https://raw.githubusercontent.com/cline/cline/main/docs/provider-config/openai.mdx
+  quote: '**[OpenAI Codex (Subscription OAuth)](#openai-codex-oauth):** Sign in with OpenAI account, using OAI subscriptions (no key management).'
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

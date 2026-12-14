@@ -1,0 +1,7 @@
+name: Claude Code
+url: https://code.claude.com/docs/en/overview
+open_source: false
+repo_url: https://github.com/anthropics/claude-code
+sign_in_methods:
+- oauth
+- api-key

@@ -1,0 +1,8 @@
+status: unknown
+sign_in_method: none
+summary: 'Checked Cline''s provider docs: there is no GitHub Copilot provider. Its VS Code Language Model API option uses whatever models VS Code exposes, and the docs do not mention Copilot.'
+sources:
+- url: https://raw.githubusercontent.com/cline/cline/main/docs/provider-config/other-30-plus-providers.mdx
+  quote: VS Code Language Model API support lets Cline use models exposed by the VS Code host environment.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

@@ -1,0 +1,11 @@
+# SAMPLE DATA. Fictional provider, plan and harness; not a real claim about any product.
+status: prohibited
+sign_in_method: none
+summary: "Sample rule: Acme AI explicitly forbids using Acme Max in MockPilot."
+ban_risk_notes: "Sample note: accounts found doing this may be suspended."
+sources:
+  - url: https://example.com/acme-ai/terms#third-party
+    quote: 'Sample quote, not a real policy: "You may not use your subscription credentials in MockPilot
+      or similar tools."'
+    retrieved: 2026-12-08
+last_verified: 2026-12-07

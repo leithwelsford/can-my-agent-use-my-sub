@@ -1,0 +1,6 @@
+name: Amp
+url: https://ampcode.com
+open_source: false
+sign_in_methods:
+- oauth
+- api-key

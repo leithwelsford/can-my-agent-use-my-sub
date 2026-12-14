@@ -1,0 +1,7 @@
+name: Codex CLI
+url: https://developers.openai.com/codex
+open_source: true
+repo_url: https://github.com/openai/codex
+sign_in_methods:
+- oauth
+- api-key

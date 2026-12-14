@@ -1,0 +1,15 @@
+status: api-only
+sign_in_method: api-key
+summary: Grok Build cannot use a Google AI plan, but you can add a Gemini API key from Google AI Studio, billed by the provider.
+how_to: Open Grok Build Settings > Models, find the provider and paste your API key.
+sources:
+- url: https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys
+  quote: Find the provider you want (OpenAI, Anthropic, Google, Azure, or AWS Bedrock) Paste your API key into the text field
+  retrieved: "2026-12-12"
+- url: https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys
+  quote: 'Google: Gemini models available through the Google AI API.'
+  retrieved: "2026-12-12"
+- url: https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys
+  quote: Your provider (OpenAI, Anthropic, Google, and others) bills you directly for the model cost of those requests.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

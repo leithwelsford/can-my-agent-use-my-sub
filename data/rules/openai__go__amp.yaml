@@ -1,0 +1,8 @@
+status: unknown
+sign_in_method: none
+summary: 'Checked Amp''s docs: they name only ChatGPT Plus and Pro for Sign in with ChatGPT and say nothing about ChatGPT Go.'
+sources:
+- url: https://ampcode.com/docs/markdown
+  quote: Use your ChatGPT Plus or Pro subscription for OpenAI models in Amp.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

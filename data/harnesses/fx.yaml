@@ -1,0 +1,7 @@
+name: fx
+url: https://fx.sh
+open_source: true
+repo_url: https://github.com/vercel-labs/fx
+sign_in_methods:
+- oauth
+- api-key

@@ -1,0 +1,7 @@
+name: Pi
+url: https://pi.dev
+open_source: true
+repo_url: https://github.com/earendil-works/pi
+sign_in_methods:
+- oauth
+- api-key

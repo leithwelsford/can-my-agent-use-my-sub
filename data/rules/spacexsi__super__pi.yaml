@@ -1,0 +1,11 @@
+status: grey
+sign_in_method: oauth
+summary: Pi offers a Grok subscription sign-in, but SpaceXSI has published nothing about using plans in Pi; it has only announced Hermes Agent.
+sources:
+- url: https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/docs/subscriptions.md
+  quote: Run `/login xai` and choose **Sign in with SuperGrok or X Premium**.
+  retrieved: "2026-12-12"
+- url: https://grok.com/news/grok-hermes
+  quote: Starting today, you can use your Grok subscription directly inside Hermes Agent.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

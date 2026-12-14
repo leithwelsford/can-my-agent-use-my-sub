@@ -1,0 +1,6 @@
+name: Grok Build (formerly Cursor)
+url: https://grok.com/product/build
+open_source: false
+sign_in_methods:
+- oauth
+- api-key

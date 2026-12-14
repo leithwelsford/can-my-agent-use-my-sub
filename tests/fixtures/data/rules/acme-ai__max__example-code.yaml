@@ -1,0 +1,11 @@
+# SAMPLE DATA. Fictional provider, plan and harness; not a real claim about any product.
+status: allowed
+sign_in_method: oauth
+summary: "Sample rule: Acme Max is officially supported in ExampleCode."
+how_to: 'Sample steps: open ExampleCode, choose "Sign in with Acme AI" and approve the request in
+  your browser.'
+sources:
+  - url: https://example.com/acme-ai/supported-apps
+    quote: 'Sample quote, not a real policy: "Subscribers may sign in to ExampleCode with their plan."'
+    retrieved: 2026-12-08
+last_verified: 2026-12-08

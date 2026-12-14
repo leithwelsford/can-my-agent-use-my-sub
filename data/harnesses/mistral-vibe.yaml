@@ -1,0 +1,7 @@
+name: Mistral Vibe
+url: https://docs.mistral.ai/vibe/code/overview
+open_source: true
+repo_url: https://github.com/mistralai/mistral-vibe
+sign_in_methods:
+- oauth
+- api-key

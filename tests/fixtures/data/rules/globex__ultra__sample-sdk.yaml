@@ -1,0 +1,16 @@
+# SAMPLE DATA. Fictional provider, plan and harness; not a real claim about any product.
+status: pilot
+sign_in_method: official-sdk
+summary: "Sample rule: Globex Ultra works in SampleSDK Runner during a limited pilot."
+how_to: "Sample steps: sign in to SampleSDK Runner with your Globex Models account before the pilot ends."
+pilot_ends: 2027-01-31
+ban_risk_notes: "Sample note: access ends when the pilot ends; nothing suggests accounts are at risk during it."
+sources:
+  - url: https://example.com/globex/pilot
+    quote: 'Sample quote, not a real policy: "During the pilot, Globex Ultra members can use their plan
+      in selected third-party apps."'
+    retrieved: 2026-12-08
+  - url: https://example.com/globex/pilot-faq
+    quote: 'Sample quote, not a real policy: "The pilot runs until 31 January 2027."'
+    retrieved: 2026-12-08
+last_verified: 2026-12-09

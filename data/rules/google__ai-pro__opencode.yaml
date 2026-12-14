@@ -1,0 +1,12 @@
+status: api-only
+sign_in_method: api-key
+summary: Google AI Pro is not part of the pilot, so in OpenCode you need a Gemini API key, billed separately.
+how_to: Create a Gemini API key in Google AI Studio and enter it in the app's Google provider settings.
+sources:
+- url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
+  quote: This pilot is available only to personal Google AI Ultra subscribers.
+  retrieved: "2026-12-12"
+- url: https://opencode.ai/docs/providers/
+  quote: OpenCode supports Gemini models from Google with a Google AI Ultra plan or a Gemini API key.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

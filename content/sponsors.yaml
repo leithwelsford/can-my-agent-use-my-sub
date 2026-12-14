@@ -1,0 +1,18 @@
+# Sponsor grid shown on /sponsor, and on the home page once at least one sponsor is
+# listed below (an all-empty grid is left off the home page). No payment integration:
+# sponsors get in touch by email and are added here by pull request.
+
+# TODO: set the real price. Shown on /sponsor exactly as written.
+price_label: "Price to be announced"
+
+# Fixed number of slots in the grid. Unfilled slots read "Your tool here".
+slots: 8
+
+# Filled slots, in display order. Example:
+#
+# sponsors:
+#   - name: Example Tool
+#     tagline: One line about the tool, under 80 characters.
+#     url: https://example.com
+#     logo: /sponsors/example-tool.svg   # optional; file lives in public/sponsors/
+sponsors: []

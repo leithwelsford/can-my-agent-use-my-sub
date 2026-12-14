@@ -1,0 +1,12 @@
+status: api-only
+sign_in_method: api-key
+summary: Google AI Pro is not part of Google's pilot, so in Amp you need a Gemini API key from Google AI Studio, billed separately.
+how_to: Add a Google AI Studio API key in Amp's Model Routing.
+sources:
+- url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
+  quote: This pilot is available only to personal Google AI Ultra subscribers.
+  retrieved: "2026-12-12"
+- url: https://ampcode.com/docs/markdown/customize/model-routing
+  quote: API keys** for a single provider, such as Anthropic, Google AI Studio, Meta AI, OpenAI, or xAI.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

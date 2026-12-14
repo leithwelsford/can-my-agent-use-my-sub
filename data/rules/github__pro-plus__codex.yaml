@@ -1,0 +1,11 @@
+status: unknown
+sign_in_method: none
+summary: 'Checked Codex''s authentication and configuration docs: they describe signing in with ChatGPT or an OpenAI API key, and adding custom providers with an API key, but say nothing about GitHub Copilot plans or keys.'
+sources:
+- url: https://learn.chatgpt.com/docs/auth
+  quote: 'Codex supports two ways for a person to sign in when using OpenAI models: Sign in with ChatGPT for subscription access Sign in with an API key for usage-based access'
+  retrieved: "2026-12-12"
+- url: https://learn.chatgpt.com/docs/config-file/config-advanced
+  quote: Define more providers and point model_provider at them
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

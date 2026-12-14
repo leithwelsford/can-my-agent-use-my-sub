@@ -1,0 +1,10 @@
+# SAMPLE DATA. Fictional provider, plan and harness; not a real claim about any product.
+status: api-only
+sign_in_method: api-key
+summary: "Sample rule: Placeholder IDE only accepts an API key, so Globex Ultra does not apply."
+how_to: "Sample steps: create an API key in the Globex Models console and paste it into Placeholder IDE."
+sources:
+  - url: https://example.com/globex/docs/api-keys
+    quote: 'Sample quote, not a real policy: "Placeholder IDE authenticates with an API key."'
+    retrieved: 2026-12-08
+last_verified: 2026-12-05

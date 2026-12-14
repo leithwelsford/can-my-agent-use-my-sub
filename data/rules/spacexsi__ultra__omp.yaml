@@ -1,0 +1,11 @@
+status: grey
+sign_in_method: oauth
+summary: omp (oh-my-pi) offers a Grok subscription sign-in, but SpaceXSI has published nothing about using plans in omp (oh-my-pi); it has only announced Hermes Agent.
+sources:
+- url: https://raw.githubusercontent.com/can1357/oh-my-pi/main/README.md
+  quote: SuperGrok `oauth`
+  retrieved: "2026-12-12"
+- url: https://grok.com/news/grok-hermes
+  quote: Starting today, you can use your Grok subscription directly inside Hermes Agent.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

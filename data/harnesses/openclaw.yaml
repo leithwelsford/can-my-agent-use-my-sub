@@ -1,0 +1,8 @@
+name: OpenClaw
+url: https://openclaw.ai
+open_source: true
+repo_url: https://github.com/openclaw/openclaw
+sign_in_methods:
+- oauth
+- cli-login-reuse
+- api-key

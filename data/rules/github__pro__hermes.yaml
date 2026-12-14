@@ -1,0 +1,9 @@
+status: grey
+sign_in_method: oauth
+summary: Hermes Agent can sign in to GitHub Copilot through a labs plugin that Nous Research builds but does not support, and GitHub has published no rule allowing or banning it.
+ban_risk_notes: The plugin is unsupported by Hermes's own makers.
+sources:
+- url: https://hermesagent.com/docs/integrations/providers
+  quote: They ship as the github-copilot labs plugin — built by Nous Research, but not supported
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

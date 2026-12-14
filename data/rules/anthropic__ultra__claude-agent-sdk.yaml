@@ -1,0 +1,13 @@
+status: allowed
+sign_in_method: official-sdk
+summary: You can run the Agent SDK and claude -p on your own plan, and it draws from your plan limits, but you may not ship an app that lets other people log in with their Claude plan.
+how_to: Log in to Claude Code with your Claude account on the same machine; the SDK uses that login.
+ban_risk_notes: Anthropic says advertised plan limits "assume ordinary, individual usage of Claude Code and the Agent SDK" and that it "reserves the right to take measures to enforce these restrictions and may do so without prior notice." Keep it to your own, interactive-scale use.
+sources:
+- url: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan
+  quote: when you’re signed in with your Claude plan, the Claude Agent SDK and claude -p still draw from your subscription limits.
+  retrieved: "2026-12-12"
+- url: https://code.claude.com/docs/en/agent-sdk/overview
+  quote: Unless previously approved, Anthropic does not allow third party developers to offer claude.ai login or rate limits for their products, including agents built on the Claude Agent SDK.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

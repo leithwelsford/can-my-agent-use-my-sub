@@ -1,0 +1,18 @@
+status: grey
+sign_in_method: oauth
+summary: Hermes Agent logs in to your Claude account itself. Anthropic allows third-party apps to offer Claude login only when it has approved them, and has not said publicly whether Hermes is approved. Hermes's own docs say this route spends only purchased extra usage, not your Max plan allowance.
+ban_risk_notes: If Hermes is not approved, this is the kind of use Anthropic says it "reserves the right to take measures to enforce" against, and it "may do so without prior notice." Anthropic's own pages do not describe the extra-usage billing that Hermes's docs report. An Anthropic API key in Hermes avoids the question.
+sources:
+- url: https://code.claude.com/docs/en/legal-and-compliance
+  quote: Anthropic does not permit third-party developers to offer Claude.ai login into their own applications, or to route requests through Free, Pro, Max, or Ultra plan credentials on behalf of their users.
+  retrieved: "2026-12-13"
+- url: https://code.claude.com/docs/en/agent-sdk/overview
+  quote: Unless previously approved, Anthropic does not allow third party developers to offer claude.ai login or rate limits for their products, including agents built on the Claude Agent SDK.
+  retrieved: "2026-12-13"
+- url: https://hermesagent.com/docs/integrations/providers
+  quote: It only works if you're on a Claude Max plan and have purchased extra usage credits
+  retrieved: "2026-12-13"
+- url: https://hermesagent.com/docs/integrations/providers
+  quote: The base Max plan allowance (the usage included in Claude Code by default) is not consumed by Hermes
+  retrieved: "2026-12-13"
+last_verified: "2026-12-13"

@@ -1,0 +1,27 @@
+name: SpaceXSI (Grok, Grok Build, formerly Cursor)
+url: https://grok.com/pricing
+plans:
+- id: plus
+  name: The X Subscription Plus
+  price_usd_month: 8
+  billing_notes: $8 per month on monthly billing. Grok Build models run at fixed settings, without third-party models. Replaces SuperGrok, X Premium and the old Cursor plans for new customers.
+  api_equivalent_models:
+  - grok-4-7
+- id: premium
+  name: The X Subscription Premium
+  price_usd_month: 30
+  billing_notes: $30 per month on monthly billing, 4x the Plus usage pool.
+  api_equivalent_models:
+  - grok-4-7
+- id: super
+  name: The X Subscription Super
+  price_usd_month: 100
+  billing_notes: $100 per month on monthly billing, 15x the Plus usage pool.
+  api_equivalent_models:
+  - grok-4-7
+- id: ultra
+  name: The X Subscription Ultra
+  price_usd_month: 200
+  billing_notes: $200 per month on monthly billing, 50x the Plus usage pool.
+  api_equivalent_models:
+  - grok-4-7

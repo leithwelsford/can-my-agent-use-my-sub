@@ -1,0 +1,20 @@
+status: pilot
+sign_in_method: oauth
+summary: Google lists OpenClaw as an eligible app for its Google AI Ultra pilot, which gives personal Ultra subscribers a separate monthly allowance until January 9, 2027.
+how_to: Choose Google in OpenClaw's model setup and pick the Google AI Ultra plan sign-in. Google asks you to reconnect every 7 days.
+pilot_ends: "2027-01-09"
+ban_risk_notes: Sign in through the app's own "Google AI Ultra" option only. Google says reusing an Antigravity login, OAuth token, or unofficial plugin or proxy outside the official Antigravity runtime violates the Antigravity terms and may suspend your Antigravity access. Pilot requests follow the Gemini API Unpaid Services terms, so they may be logged and used to improve Google products. Workspace, family-member and Business accounts are not eligible.
+sources:
+- url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
+  quote: Only connect your Google AI Ultra plan to the officially listed eligible apps on this page (Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi).
+  retrieved: "2026-12-12"
+- url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
+  quote: This is a fixed 30-day pilot ending on January 9, 2027
+  retrieved: "2026-12-12"
+- url: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
+  quote: Today, we’re launching a new pilot that lets Google AI Ultra subscribers use their personal plan
+  retrieved: "2026-12-12"
+- url: https://docs.openclaw.ai/providers/google
+  quote: 'Auth: Google AI Ultra plan sign-in, or GEMINI_API_KEY'
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

@@ -1,0 +1,8 @@
+status: unknown
+sign_in_method: none
+summary: 'Checked OpenCode''s providers page: it describes no Mistral sign-in or Mistral plan, only a general model catalog where you enter each provider''s credentials.'
+sources:
+- url: https://opencode.ai/docs/providers/
+  quote: Run /connect , choose a provider, and enter its credentials.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

@@ -1,0 +1,12 @@
+status: allowed
+sign_in_method: oauth
+summary: 'Claude Code is included in the plan: sign in to it with your Claude account.'
+how_to: Install Claude Code, run claude, and choose to log in with your Claude account.
+sources:
+- url: https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan
+  quote: With Pro, Max, and Ultra plans, you now have access to both Claude on the web, desktop, and mobile apps and Claude Code in your terminal with one unified subscription.
+  retrieved: "2026-12-12"
+- url: https://code.claude.com/docs/en/legal-and-compliance
+  quote: Nor does it prevent an end user from signing in to the unmodified Claude Code binary with their own Claude subscription
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

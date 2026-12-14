@@ -1,0 +1,11 @@
+status: not-supported
+sign_in_method: none
+summary: Claude Code only signs in with Claude accounts, the Claude Console or a cloud provider for Claude models, and Anthropic does not support routing it to non-Claude models, so a X Subscription plan cannot be used.
+sources:
+- url: https://code.claude.com/docs/en/authentication
+  quote: Individual users can log in with a claude.ai account, while teams can use Claude for Teams or Enterprise, the Claude Console, or a cloud provider like Amazon Bedrock, Google Cloud’s Agent Platform, or Microsoft Foundry.
+  retrieved: "2026-12-12"
+- url: https://code.claude.com/docs/en/llm-gateway
+  quote: Anthropic doesn’t endorse, maintain, or audit third-party gateway products, and doesn’t support routing Claude Code to non-Claude models through any gateway.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

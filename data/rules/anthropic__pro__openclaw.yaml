@@ -1,0 +1,22 @@
+status: allowed
+sign_in_method: cli-login-reuse
+summary: OpenClaw can use your plan by driving the official Claude Code program you signed in to yourself; Anthropic says third-party app usage still draws from plan limits.
+how_to: Install Claude Code and sign in with your Claude account, then choose the Claude Code / Claude CLI option in OpenClaw. Do not use any option that asks OpenClaw to log you in to Claude itself, and do not use OpenClaw's Anthropic setup-token option, where you paste a Claude token into OpenClaw.
+ban_risk_notes: Anthropic says advertised plan limits "assume ordinary, individual usage of Claude Code and the Agent SDK" and that it "reserves the right to take measures to enforce these restrictions and may do so without prior notice." Keep it to your own, interactive-scale use. This rests on reading Anthropic's two statements together; Anthropic has not named this app. OpenClaw's setup-token option is a different route, where OpenClaw holds your Claude token and sends the requests itself; Anthropic says developers "may not collect, store, or intermediate Claude.ai credentials or session tokens", so avoid it.
+sources:
+- url: https://code.claude.com/docs/en/legal-and-compliance
+  quote: Nor does it prevent an end user from signing in to the unmodified Claude Code binary with their own Claude subscription
+  retrieved: "2026-12-13"
+- url: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan
+  quote: 'For now, nothing has changed: Claude Agent SDK, claude -p, and third-party app usage still draw from your subscription limits.'
+  retrieved: "2026-12-13"
+- url: https://raw.githubusercontent.com/openclaw/openclaw/main/docs/providers/anthropic.md
+  quote: OpenClaw uses a non-secret route marker and never reads, persists, refreshes, selects, or forwards the native login tokens.
+  retrieved: "2026-12-13"
+- url: https://raw.githubusercontent.com/openclaw/openclaw/main/docs/providers/anthropic.md
+  quote: Direct Messages API requests using a setup token advertise a Claude Code client version
+  retrieved: "2026-12-13"
+- url: https://code.claude.com/docs/en/legal-and-compliance
+  quote: developers may not collect, store, or intermediate Claude.ai credentials or session tokens
+  retrieved: "2026-12-13"
+last_verified: "2026-12-13"

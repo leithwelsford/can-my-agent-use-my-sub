@@ -1,0 +1,12 @@
+status: grey
+sign_in_method: oauth
+summary: Amp can connect a GitHub Copilot subscription in its model routing, but GitHub has published no rule allowing or banning it.
+ban_risk_notes: Amp sends model requests from its own servers, not from your machine.
+sources:
+- url: https://ampcode.com/docs/markdown/customize/model-routing
+  quote: ask Puck to connect your Copilot subscription
+  retrieved: "2026-12-12"
+- url: https://ampcode.com/docs/markdown/customize/model-routing
+  quote: Amp sends model requests from its own servers.
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

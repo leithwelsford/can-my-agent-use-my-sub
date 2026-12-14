@@ -1,0 +1,23 @@
+# SAMPLE DATA. Fictional provider, plan and harness; not a real claim about any product.
+name: Globex Models
+url: https://example.com/globex
+plans:
+  - id: starter
+    name: Globex Starter
+    price_usd_month: 9.99
+    billing_notes: Sample plan. Annual billing available.
+    api_equivalent_models:
+      - globex-g2.5-flash
+  - id: pro
+    name: Globex Pro
+    price_usd_month: 30
+    billing_notes: Sample plan.
+    api_equivalent_models:
+      - globex-g2.5-flash
+  - id: ultra
+    name: Globex Ultra
+    price_usd_month: 250
+    billing_notes: Sample plan. Includes the fictional third-party pilot.
+    api_equivalent_models:
+      - globex-g3-pro
+      - globex-g2.5-flash

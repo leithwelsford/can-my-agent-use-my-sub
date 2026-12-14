@@ -1,0 +1,8 @@
+status: not-supported
+sign_in_method: none
+summary: Grok Build only accepts its own plans or your API keys for OpenAI, Anthropic, Google, Azure or AWS Bedrock, so a GitHub Copilot plan cannot be used.
+sources:
+- url: https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys
+  quote: Find the provider you want (OpenAI, Anthropic, Google, Azure, or AWS Bedrock) Paste your API key into the text field
+  retrieved: "2026-12-12"
+last_verified: "2026-12-12"

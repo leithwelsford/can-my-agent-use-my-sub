@@ -62,6 +62,10 @@ export function CostComparison({ planName, planPriceUsdMonth, models }: { planNa
           <span>Light (1 h/day)</span>
           <span>Heavy 24/7</span>
         </div>
+        <p className={`mt-2 text-sm ${muted}`} data-testid="cost-caveat">
+          This estimates what the API would charge for that much work. A subscription has usage limits, so the plan may not actually give
+          you this much usage.
+        </p>
       </div>
 
       <ul className="divide-y divide-zinc-200 border-y border-zinc-300 dark:divide-zinc-800 dark:border-zinc-700">
@@ -106,8 +110,7 @@ export function CostComparison({ planName, planPriceUsdMonth, models }: { planNa
         {(assumptions.inputTokensPerHour / 1_000_000).toLocaleString('en-US')}M input tokens and writes about{' '}
         {(assumptions.outputTokensPerHour / 1000).toLocaleString('en-US')}k output tokens, over a {assumptions.daysPerMonth}-day month. At this
         setting that is {formatTokens(comparison.inputMtokPerMonth)} input and {formatTokens(comparison.outputMtokPerMonth)} output tokens a
-        month, billed at list price with no prompt-caching or batch discount, so a real API bill may be lower. A subscription also has usage
-        limits, so it may not actually give you this much usage.
+        month, billed at list price with no prompt-caching or batch discount, so a real API bill may be lower.
       </p>
     </div>
   );

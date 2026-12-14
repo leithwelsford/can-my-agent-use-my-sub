@@ -30,13 +30,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { provider, plan } = found;
   const rule = getRule(provider.id, plan.id, harness.id);
   const label = cellLabel(rule);
-  return pageMetadata({
-    title: `Can I use ${plan.name} in ${harness.name}? ${label}`,
-    description: `${label}. ${rule.summary || `Nobody has checked ${provider.name} ${plan.name} in ${harness.name} yet.`}`,
-    path: cellPath(provider.id, plan.id, harness.id),
-    image: ogImagePath.cell(provider.id, plan.id, harness.id),
-    imageAlt: `${plan.name} in ${harness.name}: ${label}`,
-  });
+  return {
+    ...pageMetadata({
+      title: `Can I use ${plan.name} in ${harness.name}? ${label}`,
+      description: `${label}. ${rule.summary || `Nobody has checked ${provider.name} ${plan.name} in ${harness.name} yet.`}`,
+      path: cellPath(provider.id, plan.id, harness.id),
+      image: ogImagePath.cell(provider.id, plan.id, harness.id),
+      imageAlt: `${plan.name} in ${harness.name}: ${label}`,
+    }),
+    // Kept out of search results until someone has researched the cell.
+    ...(rule.researched ? {} : { robots: { index: false, follow: true } }),
+  };
 }
 
 export default async function CellPage({ params }: Props) {

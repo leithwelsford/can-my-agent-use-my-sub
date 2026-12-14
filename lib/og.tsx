@@ -3,7 +3,7 @@ import path from 'node:path';
 import { Resvg } from '@resvg/resvg-js';
 import satori from 'satori';
 import { getHarness, getPlan, getProvider, getRule, loadSite, STATUSES, type Status } from './data';
-import { formatDate } from './dates';
+import { formatDate, isPast } from './dates';
 import { OG_IMAGE_SIZE } from './og-size';
 import { SITE_NAME, SITE_TITLE, SITE_URL } from './site';
 import { cellLabel, STATUS_META } from './status';
@@ -107,7 +107,9 @@ function specFor(segments: string[]): OgSpec | undefined {
     if (!found || !harness) return undefined;
     const rule = getRule(found.provider.id, found.plan.id, harness.id);
     const details: string[] = [];
-    if (rule.status === 'pilot' && rule.pilot_ends) details.push(`Pilot ends ${formatDate(rule.pilot_ends)}`);
+    if (rule.status === 'pilot' && rule.pilot_ends) {
+      details.push(`Pilot ${isPast(rule.pilot_ends, loadSite().today) ? 'ended' : 'ends'} ${formatDate(rule.pilot_ends)}`);
+    }
     if (rule.last_verified) details.push(`${rule.status === 'unknown' ? 'Checked' : 'Verified'} ${formatDate(rule.last_verified)}`);
     return {
       eyebrow: `Can I use my ${found.provider.name} subscription?`,

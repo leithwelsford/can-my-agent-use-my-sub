@@ -5,7 +5,8 @@ import { formatUsd } from '@/lib/cost';
 import { formatDate, formatDateCompact, isPast, isStale, toIsoDate } from '@/lib/dates';
 import { matrixKey, UNKNOWN_CELL, type MatrixCell, type MatrixData } from '@/lib/matrix';
 import { cellPath, harnessPath, planPath, reportPath } from '@/lib/routes';
-import { cellClassName, cellLabel, SIGN_IN_LABELS, STATUS_META, verificationText } from '@/lib/status';
+import { searchMatrix } from '@/lib/search';
+import { cellClassName, cellLabel, pilotEnded, SIGN_IN_LABELS, STATUS_META, verificationText, worksWithoutExtraCost } from '@/lib/status';
 import { CellDetail } from './CellDetail';
 import { CopyLinkButton } from './CopyLinkButton';
 import { StaleBadge, StatusBadge } from './StatusBadge';
@@ -118,14 +119,23 @@ export function MatrixExplorer({ data }: { data: MatrixData }) {
     return map;
   }, [allRows, data]);
 
-  const tokens = query.toLowerCase().split(/\s+/).filter(Boolean);
-  const narrowing = tokens.length > 0 || noExtraCost;
+  // Names first ("ChatGPT Plus Codex" is that plan in that harness); the rule text only when no name matches.
+  const search = useMemo(
+    () =>
+      searchMatrix(query, {
+        plans: allRows.map(({ provider, plan }) => ({ providerId: provider.id, providerName: provider.name, planId: plan.id, planName: plan.name })),
+        harnesses: data.harnesses,
+        text: (key) => haystacks.get(key) ?? '',
+      }),
+    [query, allRows, data.harnesses, haystacks],
+  );
+  const narrowing = search.mode !== 'all' || noExtraCost;
 
   const matches = (providerId: string, planId: string, harnessId: string): boolean => {
     const key = matrixKey(providerId, planId, harnessId);
-    if (noExtraCost && !STATUS_META[(data.cells[key] ?? UNKNOWN_CELL).status].noExtraCost) return false;
-    const haystack = haystacks.get(key) ?? '';
-    return tokens.every((token) => haystack.includes(token));
+    // A pilot past its end date does not count as working without extra cost.
+    if (noExtraCost && !worksWithoutExtraCost(data.cells[key] ?? UNKNOWN_CELL, today)) return false;
+    return search.mode === 'all' || search.keys.has(key);
   };
 
   const candidateRows = allRows.filter(
@@ -140,6 +150,16 @@ export function MatrixExplorer({ data }: { data: MatrixData }) {
   const cols = narrowing
     ? candidateCols.filter((harness) => candidateRows.some(({ provider, plan }) => matches(provider.id, plan.id, harness.id)))
     : candidateCols;
+
+  // A search that names exactly one plan and one harness gets its answer spelled out above the table.
+  const answer =
+    search.mode === 'names' && search.keys.size === 1
+      ? candidateRows
+          .flatMap(({ provider, plan }) => candidateCols.map((harness) => ({ provider, plan, harness })))
+          .find(({ provider, plan, harness }) => matches(provider.id, plan.id, harness.id))
+      : undefined;
+
+  const answerCell = answer ? getCell(answer.provider.id, answer.plan.id, answer.harness.id) : undefined;
 
   const chipCount = providerFilter.size + harnessFilter.size;
   // Chips that are switched on are never hidden, so an active filter is always visible.
@@ -191,8 +211,25 @@ export function MatrixExplorer({ data }: { data: MatrixData }) {
     }
   };
 
+  /**
+   * Keyboard focus can land on a cell that sits under the sticky plan column or the sticky
+   * header row (tabbing backwards does this). Scroll just far enough to bring it out.
+   */
+  const revealFocusedCell = (event: React.FocusEvent<HTMLDivElement>) => {
+    const cell = (event.target as HTMLElement).closest<HTMLElement>('a[data-cell]');
+    if (!cell || !cell.matches(':focus-visible')) return;
+    const region = event.currentTarget;
+    const planColumn = cell.closest('tr')?.querySelector('th[scope="row"]')?.getBoundingClientRect();
+    const headerRow = region.querySelector('thead th')?.getBoundingClientRect();
+    const box = cell.getBoundingClientRect();
+    const gap = 6;
+    if (planColumn && box.left < planColumn.right + gap) region.scrollLeft -= planColumn.right + gap - box.left;
+    if (headerRow && box.top < headerRow.bottom + gap) region.scrollTop -= headerRow.bottom + gap - box.top;
+  };
+
   /** The short answer shown in a matrix cell; the two kinds of unknown read differently. */
   const matrixLabel = (cell: MatrixCell) => {
+    if (pilotEnded(cell, today)) return 'Pilot ended';
     if (cell.status !== 'unknown') return STATUS_META[cell.status].label;
     if (!cell.researched) return 'Not yet researched';
     // Kept short so columns stay narrow; screen readers still get the whole phrase.
@@ -204,7 +241,7 @@ export function MatrixExplorer({ data }: { data: MatrixData }) {
   };
 
   /** Cells that carry an answer are bold; "not supported" and both kinds of unknown stay plain so they recede. */
-  const isQuiet = (cell: MatrixCell) => cell.status === 'not-supported' || cell.status === 'unknown';
+  const isQuiet = (cell: MatrixCell) => cell.status === 'not-supported' || cell.status === 'unknown' || pilotEnded(cell, today);
 
   /** Pilot end date and "last verified" for a cell. `compact` is the narrow form used inside the table. */
   const cellLines = (cell: MatrixCell, compact: boolean) => {
@@ -213,7 +250,7 @@ export function MatrixExplorer({ data }: { data: MatrixData }) {
       <>
         {cell.status === 'pilot' && cell.pilot_ends ? (
           <span className="block text-[11px] leading-4">
-            {isPast(cell.pilot_ends, today) ? 'ended' : 'until'}{' '}
+            {isPast(cell.pilot_ends, today) ? 'on' : 'until'}{' '}
             {compact ? formatDateCompact(cell.pilot_ends, today) : formatDate(cell.pilot_ends)}
           </span>
         ) : null}
@@ -257,7 +294,7 @@ export function MatrixExplorer({ data }: { data: MatrixData }) {
               id="matrix-search"
               type="search"
               className={input}
-              placeholder="Search plans, harnesses, rules, sources…"
+              placeholder="Try “ChatGPT Plus Codex” or “Claude Pro”"
               value={query}
               onChange={(event) => setQuery(event.target.value)}
               autoComplete="off"
@@ -291,7 +328,7 @@ export function MatrixExplorer({ data }: { data: MatrixData }) {
               onChange={(event) => setNoExtraCost(event.target.checked)}
             />
             <span>
-              Works without extra cost <span className={muted}>(allowed or pilot)</span>
+              Works without extra cost <span className={muted}>(allowed or a running pilot)</span>
             </span>
           </label>
           <button
@@ -347,6 +384,35 @@ export function MatrixExplorer({ data }: { data: MatrixData }) {
         </div>
       </div>
 
+      {/* ---------- Direct answer ---------- */}
+      {answer && answerCell ? (
+        <div className="mt-4 rounded-lg border border-zinc-300 p-4 dark:border-zinc-700" data-testid="search-answer">
+          <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
+            <span className="text-lg font-semibold">
+              {answer.plan.name} in {answer.harness.name}
+            </span>
+            {pilotEnded(answerCell, today) ? (
+              <span className={`rounded-md px-2 py-0.5 text-xs font-semibold ${STATUS_META.unknown.className}`}>Pilot ended</span>
+            ) : answerCell.status === 'unknown' ? (
+              <span className={`rounded-md px-2 py-0.5 text-xs font-semibold ${STATUS_META.unknown.className}`}>{cellLabel(answerCell)}</span>
+            ) : (
+              <StatusBadge status={answerCell.status} />
+            )}
+          </p>
+          {answerCell.summary ? <p className="mt-1">{answerCell.summary}</p> : null}
+          <p className={`mt-1 text-sm ${muted}`}>
+            {verificationText(answerCell)} ·{' '}
+            <a
+              className={link}
+              href={cellPath(answer.provider.id, answer.plan.id, answer.harness.id)}
+              onClick={(event) => openCell(event, matrixKey(answer.provider.id, answer.plan.id, answer.harness.id))}
+            >
+              Sources and details
+            </a>
+          </p>
+        </div>
+      ) : null}
+
       {/* ---------- Results ---------- */}
       {rows.length === 0 || cols.length === 0 ? (
         <p className="mt-4 rounded-lg border border-dashed border-zinc-300 p-6 text-center dark:border-zinc-700">
@@ -372,18 +438,23 @@ export function MatrixExplorer({ data }: { data: MatrixData }) {
                 {cols.map((harness) => {
                   const key = matrixKey(provider.id, plan.id, harness.id);
                   const cell = getCell(provider.id, plan.id, harness.id);
-                  const dimmed = narrowing && !matches(provider.id, plan.id, harness.id);
+                  // Cards that do not match are left out, not faded: faded text was too faint to read.
+                  if (narrowing && !matches(provider.id, plan.id, harness.id)) return null;
                   return (
                     <li key={harness.id}>
                       <a
                         href={cellPath(provider.id, plan.id, harness.id)}
                         onClick={(event) => openCell(event, key)}
                         data-cell={key}
-                        className={`block h-full rounded-lg border border-zinc-200 p-3 hover:border-zinc-400 dark:border-zinc-800 dark:hover:border-zinc-600 ${focusRing} ${dimmed ? 'opacity-40' : ''}`}
+                        className={`block h-full rounded-lg border border-zinc-200 p-3 hover:border-zinc-400 dark:border-zinc-800 dark:hover:border-zinc-600 ${focusRing}`}
                       >
                         <span className="flex items-center justify-between gap-2">
                           <span className="font-semibold">{harness.name}</span>
-                          <StatusBadge status={cell.status} />
+                          {pilotEnded(cell, today) ? (
+                            <span className={`shrink-0 rounded-md px-2 py-0.5 text-xs font-semibold ${STATUS_META.unknown.className}`}>Pilot ended</span>
+                          ) : (
+                            <StatusBadge status={cell.status} />
+                          )}
                         </span>
                         {cell.summary ? <span className="mt-1 block text-sm">{cell.summary}</span> : null}
                         <span className={`mt-1 block ${muted}`}>{cellLines(cell, false)}</span>
@@ -398,10 +469,11 @@ export function MatrixExplorer({ data }: { data: MatrixData }) {
       ) : (
         /* `relative` keeps the visually hidden labels inside the scroll box, so they cannot widen the page. */
         <div
-          className="relative mt-4 max-h-[85dvh] overflow-auto overscroll-x-contain rounded-lg border border-zinc-200 dark:border-zinc-800"
+          className="relative mt-4 max-h-[85dvh] scroll-pt-16 scroll-pl-32 overflow-auto overscroll-x-contain rounded-lg border border-zinc-200 sm:scroll-pl-44 dark:border-zinc-800"
           role="region"
           aria-label="Matrix table; scroll sideways for more harnesses"
           tabIndex={0}
+          onFocus={revealFocusedCell}
         >
           <table className="w-max min-w-full border-separate border-spacing-0 text-sm">
             <caption className="sr-only">
@@ -457,7 +529,10 @@ export function MatrixExplorer({ data }: { data: MatrixData }) {
                         {cols.map((harness) => {
                           const key = matrixKey(provider.id, plan.id, harness.id);
                           const cell = getCell(provider.id, plan.id, harness.id);
-                          const dimmed = narrowing && !matches(provider.id, plan.id, harness.id);
+                          // A cell that does not match the filter is left empty: nothing faint to read and nothing to tab through.
+                          if (narrowing && !matches(provider.id, plan.id, harness.id)) {
+                            return <td key={harness.id} className={`p-0.5 ${cellBorder}`} data-filtered-out="" />;
+                          }
                           return (
                             <td key={harness.id} className={`p-0.5 align-top ${cellBorder}`}>
                               {/* `w-0 min-w-full`: the cell fills its column but never widens it, so the header alone sets the width. */}
@@ -467,7 +542,7 @@ export function MatrixExplorer({ data }: { data: MatrixData }) {
                                 data-cell={key}
                                 data-status={cell.status}
                                 data-researched={cell.researched}
-                                className={`block h-full min-h-11 w-0 min-w-full rounded px-1.5 py-1 hover:brightness-95 dark:hover:brightness-125 ${focusRing} ${cellClassName(cell)} ${dimmed ? 'opacity-30' : ''}`}
+                                className={`block h-full min-h-11 w-0 min-w-full rounded px-1.5 py-1 hover:brightness-95 dark:hover:brightness-125 ${focusRing} ${cellClassName(cell, today)}`}
                               >
                                 <span className="sr-only">
                                   {plan.name} in {harness.name}:{' '}

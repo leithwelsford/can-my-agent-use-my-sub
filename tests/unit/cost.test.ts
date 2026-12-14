@@ -12,9 +12,10 @@ const large: ModelPrice = { id: 'large', name: 'Large', input_usd_per_mtok: 5, o
 const small: ModelPrice = { id: 'small', name: 'Small', input_usd_per_mtok: 1, output_usd_per_mtok: 5 };
 
 describe('estimateCostComparison', () => {
-  it('defaults to a heavy 24/7 user', () => {
-    expect(DEFAULT_HOURS_PER_DAY).toBe(24);
-    expect(usageLevelLabel(DEFAULT_HOURS_PER_DAY)).toBe('Heavy 24/7 user');
+  it('defaults to a regular user, with 24/7 at the far end', () => {
+    expect(DEFAULT_HOURS_PER_DAY).toBe(4);
+    expect(usageLevelLabel(DEFAULT_HOURS_PER_DAY)).toBe('Regular user');
+    expect(usageLevelLabel(24)).toBe('Heavy 24/7 user');
   });
 
   it('turns hours per day into monthly tokens using the stated assumptions', () => {

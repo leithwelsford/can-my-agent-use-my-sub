@@ -27,7 +27,7 @@ test('the matrix loads and a cell opens its detail drawer', async ({ page }) => 
 
   // "Not supported" never counts as working without extra cost.
   await page.getByLabel(/Works without extra cost/).check();
-  await expect(page.locator('table a[data-status="not-supported"]:not(.opacity-30)')).toHaveCount(0);
+  await expect(page.locator('table a[data-status="not-supported"]')).toHaveCount(0);
   await page.getByLabel(/Works without extra cost/).uncheck();
   expect(await page.locator('table tbody th[scope="row"]').count()).toBeGreaterThan(0);
 

@@ -1,9 +1,9 @@
 status: pilot
 sign_in_method: oauth
-summary: Google lists Hermes Agent as an eligible app for its Google AI Ultra pilot, which gives personal Ultra subscribers a separate monthly allowance until January 9, 2027.
+summary: Google lists Hermes Agent as an eligible app for its Google AI Ultra pilot, which gives personal Ultra subscribers a separate monthly allowance until January 9, 2027. It is for personal projects only. For work or commercial code, Google says to use a paid Gemini API key.
 how_to: Run hermes model, choose Google (Google AI Ultra plan or Gemini API key), then Sign in with Google (AI Ultra). Google asks you to reconnect every 7 days.
 pilot_ends: "2027-01-09"
-ban_risk_notes: Sign in through the app's own "Google AI Ultra" option only. Google says reusing an Antigravity login, OAuth token, or unofficial plugin or proxy outside the official Antigravity runtime violates the Antigravity terms and may suspend your Antigravity access. Pilot requests follow the Gemini API Unpaid Services terms, so they may be logged and used to improve Google products. Workspace, family-member and Business accounts are not eligible.
+ban_risk_notes: Sign in through the app's own "Google AI Ultra" option only. Google says reusing an Antigravity login, OAuth token, or unofficial plugin or proxy outside the official Antigravity runtime violates the Antigravity terms and may suspend your Antigravity access. Pilot requests follow the Gemini API Unpaid Services terms, so they may be logged and used to improve Google products. Workspace, family-member and Business accounts are not eligible. Google also says not to send confidential or regulated enterprise code through a personal Ultra plan.
 sources:
 - url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
   quote: Only connect your Google AI Ultra plan to the officially listed eligible apps on this page (Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi).
@@ -17,4 +17,10 @@ sources:
 - url: https://hermesagent.com/docs/integrations/providers
   quote: non-Ultra plans such as Google AI Pro are not eligible
   retrieved: "2026-12-12"
+- url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
+  quote: For work or commercial code, connect a paid Gemini API key backed by Google Cloud Billing under the Paid Services terms.
+  retrieved: "2026-12-14"
+- url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
+  quote: Do not send confidential or regulated enterprise code using a personal Google AI Ultra plan.
+  retrieved: "2026-12-14"
 last_verified: "2026-12-12"

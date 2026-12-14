@@ -27,8 +27,11 @@ export const DEFAULT_USAGE_ASSUMPTIONS: UsageAssumptions = {
 
 export const MIN_HOURS_PER_DAY = 1;
 export const MAX_HOURS_PER_DAY = 24;
-/** The slider defaults to a "heavy 24/7 user": an agent running around the clock. */
-export const DEFAULT_HOURS_PER_DAY = 24;
+/**
+ * The slider starts at a regular working pattern. Round-the-clock use is still
+ * there at the far end, but it is not what most people's bill would look like.
+ */
+export const DEFAULT_HOURS_PER_DAY = 4;
 
 export interface ModelPrice {
   id: string;

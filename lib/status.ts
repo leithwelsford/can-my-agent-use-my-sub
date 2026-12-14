@@ -1,5 +1,5 @@
 import type { SignInMethod, Status } from './data/schema';
-import { formatDate } from './dates';
+import { formatDate, isPast } from './dates';
 
 export interface StatusMeta {
   label: string;
@@ -115,9 +115,26 @@ export function verificationText(cell: UnknownAware): string {
  * plain muted text with no box, so it never outweighs a real answer; a cell with no file
  * (nobody has looked) keeps the dashed outline.
  */
-export function cellClassName(cell: UnknownAware): string {
+export function cellClassName(cell: UnknownAware & PilotAware, today?: string): string {
   if (cell.status === 'unknown' && cell.researched) {
     return 'bg-transparent text-zinc-600 dark:text-zinc-400';
   }
+  // A pilot past its end date no longer reads as a live answer until someone re-checks it.
+  if (today && pilotEnded(cell, today)) return STATUS_META.unknown.className;
   return STATUS_META[cell.status].className;
+}
+
+interface PilotAware {
+  status: Status;
+  pilot_ends?: string;
+}
+
+/** A pilot whose published end date has passed. The cell needs re-checking before it counts as usable. */
+export function pilotEnded(cell: PilotAware, today: string): boolean {
+  return cell.status === 'pilot' && isPast(cell.pilot_ends, today);
+}
+
+/** Whether a cell counts for the "works without extra cost" filter today: allowed, or a pilot that is still running. */
+export function worksWithoutExtraCost(cell: PilotAware, today: string): boolean {
+  return STATUS_META[cell.status].noExtraCost && !pilotEnded(cell, today);
 }

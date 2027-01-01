@@ -5,10 +5,10 @@ how_to: Create a Gemini API key in Google AI Studio and enter it in the app's Go
 sources:
 - url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
   quote: This pilot is available only to personal Google AI Ultra subscribers.
-  retrieved: "2026-12-12"
+  retrieved: "2027-01-01"
 - url: https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/docs/subscriptions.md
   quote: Run `/login google-ai-ultra`, or `/login`, **Sign in with an account**, **Google AI Ultra plan**.
-  retrieved: "2026-12-12"
+  retrieved: "2027-01-01"
 - url: https://aistudio.google.com/docs/google-ai-plans
   quote: Claimed Google Cloud credits apply to Gemini API requests made with a paid API key, both in AI Studio and in external applications.
   retrieved: "2027-01-01"

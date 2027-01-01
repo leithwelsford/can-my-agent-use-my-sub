@@ -6,10 +6,10 @@ ban_risk_notes: Anthropic says advertised plan limits "assume ordinary, individu
 sources:
 - url: https://code.claude.com/docs/en/legal-and-compliance
   quote: Nor does it prevent an end user from signing in to the unmodified Claude Code binary with their own Claude subscription
-  retrieved: "2026-12-13"
+  retrieved: "2027-01-01"
 - url: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan
   quote: 'For now, nothing has changed: Claude Agent SDK, claude -p, and third-party app usage still draw from your subscription limits.'
-  retrieved: "2026-12-13"
+  retrieved: "2027-01-01"
 - url: https://raw.githubusercontent.com/openclaw/openclaw/main/docs/providers/anthropic.md
   quote: Claude owns the login. OpenClaw never reads, stores, refreshes, or forwards its tokens.
   retrieved: "2027-01-01"
@@ -18,7 +18,7 @@ sources:
   retrieved: "2027-01-01"
 - url: https://code.claude.com/docs/en/legal-and-compliance
   quote: developers may not collect, store, or intermediate Claude.ai credentials or session tokens
-  retrieved: "2026-12-13"
+  retrieved: "2027-01-01"
 - url: https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account
   quote: Anthropic may at its discretion allow paid subscribers who have enabled usage credits to use certain third-party tools to access Anthropic services included in paid subscription plans, but reserves the right to draw use of such third-party tools from usage credits rather than subscription limits.
   retrieved: "2027-01-01"

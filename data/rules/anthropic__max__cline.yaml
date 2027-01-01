@@ -6,13 +6,13 @@ ban_risk_notes: Anthropic says advertised plan limits "assume ordinary, individu
 sources:
 - url: https://code.claude.com/docs/en/legal-and-compliance
   quote: Nor does it prevent an end user from signing in to the unmodified Claude Code binary with their own Claude subscription
-  retrieved: "2026-12-12"
+  retrieved: "2027-01-01"
 - url: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan
   quote: 'For now, nothing has changed: Claude Agent SDK, claude -p, and third-party app usage still draw from your subscription limits.'
-  retrieved: "2026-12-12"
+  retrieved: "2027-01-01"
 - url: https://raw.githubusercontent.com/cline/cline/main/docs/provider-config/anthropic.mdx
   quote: Use your Claude Max/Pro subscription through the Claude CLI.
-  retrieved: "2026-12-12"
+  retrieved: "2027-01-01"
 - url: https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account
   quote: Anthropic may at its discretion allow paid subscribers who have enabled usage credits to use certain third-party tools to access Anthropic services included in paid subscription plans, but reserves the right to draw use of such third-party tools from usage credits rather than subscription limits.
   retrieved: "2027-01-01"

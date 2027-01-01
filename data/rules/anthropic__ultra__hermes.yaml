@@ -5,13 +5,13 @@ ban_risk_notes: If Hermes is not approved, this is the kind of use Anthropic say
 sources:
 - url: https://code.claude.com/docs/en/legal-and-compliance
   quote: Anthropic does not permit third-party developers to offer Claude.ai login into their own applications, or to route requests through Free, Pro, Max, or Ultra plan credentials on behalf of their users.
-  retrieved: "2026-12-13"
+  retrieved: "2027-01-01"
 - url: https://code.claude.com/docs/en/agent-sdk/overview
   quote: Unless previously approved, Anthropic does not allow third party developers to offer claude.ai login or rate limits for their products, including agents built on the Claude Agent SDK.
-  retrieved: "2026-12-13"
+  retrieved: "2027-01-01"
 - url: https://hermesagent.com/docs/integrations/providers
   quote: It only works if you're on a Claude Max plan and have purchased extra usage credits
-  retrieved: "2026-12-13"
+  retrieved: "2027-01-01"
 - url: https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account
   quote: Anthropic may at its discretion allow paid subscribers who have enabled usage credits to use certain third-party tools to access Anthropic services included in paid subscription plans, but reserves the right to draw use of such third-party tools from usage credits rather than subscription limits.
   retrieved: "2027-01-01"

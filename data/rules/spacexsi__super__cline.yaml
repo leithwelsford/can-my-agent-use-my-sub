@@ -5,5 +5,5 @@ how_to: Create an API key on the xAI platform, then choose xAI (Grok) as Cline's
 sources:
 - url: https://raw.githubusercontent.com/cline/cline/main/docs/provider-config/other-30-plus-providers.mdx
   quote: Generate an API key. 3. In Cline, choose **xAI (Grok)** and paste the key.
-  retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

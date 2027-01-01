@@ -6,8 +6,8 @@ ban_risk_notes: 'Use the plan only inside the official Antigravity runtime: Anti
 sources:
 - url: https://one.google.com/about/google-ai-plans/
   quote: Expanded rate limits in Google Antigravity
-  retrieved: "2026-12-12"
+  retrieved: "2027-01-01"
 - url: https://antigravity.google/terms
   quote: using entitlements or credentials (such as OAuth tokens) provided by the Antigravity service directly within third-party software, tools, or services outside the official Antigravity runtime
-  retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

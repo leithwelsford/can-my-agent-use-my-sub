@@ -4,5 +4,5 @@ summary: Grok Build only accepts its own plans or your API keys for OpenAI, Anth
 sources:
 - url: https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys
   quote: Find the provider you want (OpenAI, Anthropic, Google, Azure, or AWS Bedrock) Paste your API key into the text field
-  retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

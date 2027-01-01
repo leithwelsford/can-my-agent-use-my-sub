@@ -4,5 +4,5 @@ summary: omp (oh-my-pi) can sign in to GitHub Copilot, but GitHub has published 
 sources:
 - url: https://raw.githubusercontent.com/can1357/oh-my-pi/main/README.md
   quote: GitHub Copilot `oauth`
-  retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

@@ -5,10 +5,10 @@ ban_risk_notes: Amp sends model requests from its own servers, not from your mac
 sources:
 - url: https://ampcode.com/docs/markdown/customize/model-routing
   quote: such as a ChatGPT or 𝕏 Premium+/SuperGrok subscription. You sign in through your browser, and usage counts against the plan's limits.
-  retrieved: "2026-12-12"
+  retrieved: "2027-01-01"
 - url: https://grok.com/news/grok-hermes
   quote: Starting today, you can use your Grok subscription directly inside Hermes Agent.
-  retrieved: "2026-12-12"
+  retrieved: "2027-01-01"
 - url: https://grok.com/news/grok-opencode
   quote: More open-source agents and integrations are coming soon.
   retrieved: "2027-01-01"

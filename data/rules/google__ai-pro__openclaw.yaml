@@ -5,7 +5,7 @@ how_to: Create a Gemini API key in Google AI Studio and enter it in the app's Go
 sources:
 - url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
   quote: This pilot is available only to personal Google AI Ultra subscribers.
-  retrieved: "2026-12-12"
+  retrieved: "2027-01-01"
 - url: https://docs.openclaw.ai/providers/google
   quote: Auth Google AI Ultra plan sign-in, or GEMINI_API_KEY / GOOGLE_API_KEY
   retrieved: "2027-01-01"

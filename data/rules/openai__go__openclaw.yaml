@@ -1,0 +1,19 @@
+status: allowed
+sign_in_method: oauth
+summary: OpenAI lists OpenClaw as an open-source integration for Sign in with ChatGPT, and says eligible Go subscribers can use their plan in supported apps.
+how_to: In OpenClaw's OpenAI authentication setup, choose Sign in with ChatGPT (SIWC).
+ban_risk_notes: 'OpenAI''s terms say the plan must serve only you: no sharing one subscription between people, and requests must come from your own machine or a remote runtime only you control. OpenClaw says your account must support token sharing.'
+sources:
+- url: https://learn.chatgpt.com/docs/sign-in-with-chatgpt
+  quote: In supported apps, eligible ChatGPT Go, Plus, Pro, and Business subscribers can also choose to use their ChatGPT plan for AI requests.
+  retrieved: "2027-01-01"
+- url: https://learn.chatgpt.com/docs/sign-in-with-chatgpt
+  quote: 'Open-source integrations: OpenClaw OpenCode Pi T3'
+  retrieved: "2027-01-01"
+- url: https://openai.com/policies/sign-in-with-chatgpt-terms/
+  quote: Any persistent storage of Authentication Tokens must be local and under the user’s control, not in a remote or managed environment.
+  retrieved: "2027-01-01"
+- url: https://docs.openclaw.ai/providers/openai/setup
+  quote: Sign in with ChatGPT (SIWC) lets OpenClaw use your eligible ChatGPT plan for model calls. Your account and workspace must support token sharing.
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

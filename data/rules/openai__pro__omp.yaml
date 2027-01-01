@@ -1,6 +1,6 @@
 status: grey
 sign_in_method: oauth
-summary: omp (oh-my-pi) signs in to your ChatGPT plan through the Codex login; OpenAI publishes rules for Sign in with ChatGPT but says nothing about other apps reusing the Codex login.
+summary: omp (oh-my-pi) signs in to your ChatGPT plan through the Codex login; OpenAI publishes rules for Sign in with ChatGPT but says nothing about other apps reusing the Codex login. OpenAI's list of supported apps does not include omp.
 sources:
 - url: https://developers.openai.com/siwc/token-sharing-open-source
   quote: In addition to identity scopes, your open-source app can request permission to use the user’s ChatGPT plan for eligible Responses API requests.
@@ -8,4 +8,7 @@ sources:
 - url: https://raw.githubusercontent.com/can1357/oh-my-pi/main/README.md
   quote: OpenAI Codex `oauth`
   retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+- url: https://learn.chatgpt.com/docs/sign-in-with-chatgpt
+  quote: 'Apps with ChatGPT plan usage: Amp Code Conductor Dactyl Devin Hermes Agent Hyperagent Kilo Code Lovable (coming soon) Notion Vercel Vorflux Warp'
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

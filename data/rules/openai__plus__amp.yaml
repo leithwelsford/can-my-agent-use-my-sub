@@ -1,15 +1,19 @@
-status: grey
+status: allowed
 sign_in_method: oauth
-summary: Amp offers Sign in with ChatGPT, but Amp is a paid app that can run agents in the cloud, and OpenAI's public docs only cover open-source and locally hosted apps.
-ban_risk_notes: OpenAI may have approved Amp privately through its interest form; nothing public says so either way.
+summary: OpenAI lists Amp among the apps where eligible ChatGPT Go, Plus, Pro and Business subscribers can use their plan.
+how_to: In Amp's Model Routing, sign in with ChatGPT and enable Use your ChatGPT plan.
+ban_risk_notes: Use Sign in with ChatGPT rather than Amp's legacy ChatGPT connection, which is a separate sign-in.
 sources:
-- url: https://developers.openai.com/siwc/token-sharing-open-source
-  quote: These docs explain ChatGPT plan usage for open-source and locally hosted apps. If you’re interested in offering it in a paid or remotely hosted app, complete the interest form
-  retrieved: "2026-12-12"
-- url: https://openai.com/policies/sign-in-with-chatgpt-terms/
-  quote: Any persistent storage of Authentication Tokens must be local and under the user’s control, not in a remote or managed environment.
-  retrieved: "2026-12-12"
-- url: https://ampcode.com/manual
-  quote: Use your ChatGPT Plus or Pro subscription for OpenAI models in Amp.
-  retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+- url: https://learn.chatgpt.com/docs/sign-in-with-chatgpt
+  quote: In supported apps, eligible ChatGPT Go, Plus, Pro, and Business subscribers can also choose to use their ChatGPT plan for AI requests.
+  retrieved: "2027-01-01"
+- url: https://learn.chatgpt.com/docs/sign-in-with-chatgpt
+  quote: 'Apps with ChatGPT plan usage: Amp Code Conductor Dactyl Devin Hermes Agent Hyperagent Kilo Code Lovable (coming soon) Notion Vercel Vorflux Warp'
+  retrieved: "2027-01-01"
+- url: https://ampcode.com/docs/markdown/model-selector
+  quote: When you [sign in with ChatGPT](/settings/model-routing?add=chatgpt), enable **Use your ChatGPT plan**.
+  retrieved: "2027-01-01"
+- url: https://ampcode.com/docs/markdown/model-selector
+  quote: This permission is not available on every ChatGPT plan, and your workspace may not allow it.
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

@@ -1,11 +1,13 @@
-status: unknown
-sign_in_method: none
-summary: 'Checked OpenCode''s providers page: it mentions xAI models but describes no Grok subscription sign-in, and SpaceXSI has published nothing about OpenCode.'
+status: allowed
+sign_in_method: oauth
+summary: xAI announced that a SuperGrok or X Premium subscription can be used inside OpenCode.
+how_to: In OpenCode, run /connect, pick xAI, then choose a Grok OAuth sign-in and sign in with your Grok account.
+ban_risk_notes: The announcement is dated 21 May 2026, before The X Subscription replaced SuperGrok; it does not name the current plan names. OpenCode's own providers page does not describe this sign-in.
 sources:
-- url: https://opencode.ai/docs/providers/
-  quote: For most providers, connect an account first, then select a model.
-  retrieved: "2026-12-12"
-- url: https://grok.com/news/grok-hermes
-  quote: Starting today, you can use your Grok subscription directly inside Hermes Agent.
-  retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+- url: https://grok.com/news/grok-opencode
+  quote: Use your SuperGrok or X Premium subscription inside OpenCode.
+  retrieved: "2027-01-01"
+- url: https://grok.com/news/grok-opencode
+  quote: 'Pick the sign-in method that fits your setup — both use your Grok subscription:'
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

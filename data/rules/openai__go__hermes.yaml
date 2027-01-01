@@ -1,0 +1,19 @@
+status: allowed
+sign_in_method: oauth
+summary: OpenAI lists Hermes Agent among the apps where eligible ChatGPT Go, Plus, Pro and Business subscribers can use their plan.
+how_to: Run hermes model and choose ChatGPT or Codex Subscription, then sign in with your ChatGPT account.
+ban_risk_notes: Hermes's own docs say it is not documented which ChatGPT plans are eligible or how Hermes usage counts against your plan's limits.
+sources:
+- url: https://learn.chatgpt.com/docs/sign-in-with-chatgpt
+  quote: In supported apps, eligible ChatGPT Go, Plus, Pro, and Business subscribers can also choose to use their ChatGPT plan for AI requests.
+  retrieved: "2027-01-01"
+- url: https://learn.chatgpt.com/docs/sign-in-with-chatgpt
+  quote: 'Apps with ChatGPT plan usage: Amp Code Conductor Dactyl Devin Hermes Agent Hyperagent Kilo Code Lovable (coming soon) Notion Vercel Vorflux Warp'
+  retrieved: "2027-01-01"
+- url: https://hermesagent.com/docs/integrations/providers
+  quote: ChatGPT or Codex Subscription (ChatGPT OAuth, uses Codex models)
+  retrieved: "2027-01-01"
+- url: https://hermesagent.com/docs/integrations/providers
+  quote: Which ChatGPT plan tiers are eligible, and how Hermes usage counts against your plan's Codex limits, are not currently documented
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

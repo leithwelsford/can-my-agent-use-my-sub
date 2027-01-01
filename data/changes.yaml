@@ -49,6 +49,20 @@
   harnesses:
   - claude-agent-sdk
   source_url: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan
+- date: "2026-05-21"
+  title: xAI lets Grok subscribers use OpenCode
+  summary: xAI announced that a SuperGrok or X Premium subscription can be used inside OpenCode.
+  provider: spacexsi
+  harnesses:
+  - opencode
+  source_url: https://grok.com/news/grok-opencode
+- date: "2026-05-19"
+  title: xAI lets Grok subscribers use OpenClaw
+  summary: xAI announced that a SuperGrok or X Premium subscription can be used inside OpenClaw, on every tier.
+  provider: spacexsi
+  harnesses:
+  - openclaw
+  source_url: https://grok.com/news/grok-openclaw
 - date: "2026-05-15"
   title: xAI lets Grok subscribers use Hermes Agent
   summary: xAI announced that a Grok subscription can be used directly inside Hermes Agent, on every tier.
@@ -56,3 +70,10 @@
   harnesses:
   - hermes
   source_url: https://grok.com/news/grok-hermes
+- date: "2026-01-16"
+  title: GitHub officially supports Copilot plans in OpenCode
+  summary: GitHub announced that paid Copilot subscriptions can be used in OpenCode through a formal partnership.
+  provider: github
+  harnesses:
+  - opencode
+  source_url: https://github.blog/changelog/2026-01-16-github-copilot-now-supports-opencode/

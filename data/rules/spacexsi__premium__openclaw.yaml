@@ -1,15 +1,16 @@
-status: grey
+status: allowed
 sign_in_method: oauth
-summary: OpenClaw offers a Grok subscription sign-in (its docs still say SuperGrok or X Premium), but SpaceXSI has only announced Hermes Agent, not OpenClaw.
-ban_risk_notes: OpenClaw signs in through xAI's shared OAuth client, which is the one Grok Build uses.
+summary: xAI announced that a SuperGrok or X Premium subscription can be used inside OpenClaw, on every tier.
+how_to: Run openclaw onboard --auth-choice xai-oauth and sign in with your Grok account.
+ban_risk_notes: The announcement is dated 19 May 2026, before The X Subscription replaced SuperGrok; it does not name the current plan names. OpenClaw's docs say xAI's consent screen may show Grok Build, and that xAI decides which accounts can sign in this way.
 sources:
+- url: https://grok.com/news/grok-openclaw
+  quote: Starting today, log in and use your SuperGrok or X Premium subscription inside OpenClaw.
+  retrieved: "2027-01-01"
+- url: https://grok.com/news/grok-openclaw
+  quote: Connecting Grok to your OpenClaw agent is available on every tier.
+  retrieved: "2027-01-01"
 - url: https://raw.githubusercontent.com/openclaw/openclaw/main/docs/providers/xai.md
-  quote: The recommended path is Grok OAuth with an eligible SuperGrok or X Premium subscription.
-  retrieved: "2026-12-12"
-- url: https://raw.githubusercontent.com/openclaw/openclaw/main/docs/providers/xai.md
-  quote: xAI may still show Grok Build on the consent screen because OpenClaw uses xAI's shared OAuth client.
-  retrieved: "2026-12-12"
-- url: https://grok.com/news/grok-hermes
-  quote: Starting today, you can use your Grok subscription directly inside Hermes Agent.
-  retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+  quote: Use Grok OAuth with an eligible SuperGrok or X Premium subscription, or an xAI API key. OAuth needs no API key or Grok Build app, though xAI's consent screen may show Grok Build.
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

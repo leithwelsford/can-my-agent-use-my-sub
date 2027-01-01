@@ -7,6 +7,6 @@ sources:
   quote: This pilot is available only to personal Google AI Ultra subscribers.
   retrieved: "2026-12-12"
 - url: https://docs.openclaw.ai/providers/google
-  quote: 'Auth: Google AI Ultra plan sign-in, or GEMINI_API_KEY'
-  retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+  quote: Auth Google AI Ultra plan sign-in, or GEMINI_API_KEY / GOOGLE_API_KEY
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

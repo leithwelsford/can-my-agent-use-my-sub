@@ -1,7 +1,7 @@
 status: api-only
 sign_in_method: api-key
-summary: Google AI Pro is not part of the pilot, so in fx you need a Gemini API key, billed separately.
-how_to: Create a Gemini API key in Google AI Studio and enter it in the app's Google provider settings.
+summary: Google AI Pro is not part of the pilot, so in fx you need a Gemini API key. API use is pay-as-you-go, but Google AI Pro includes $10 a month in Gemini API credits that you can claim and spend on it.
+how_to: Create a Gemini API key in Google AI Studio and enter it in the app's Google provider settings. To use the credits, claim them in Google AI Studio and set up billing for the key, which usually needs a $5 deposit.
 sources:
 - url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
   quote: This pilot is available only to personal Google AI Ultra subscribers.
@@ -9,4 +9,13 @@ sources:
 - url: https://raw.githubusercontent.com/vercel-labs/fx/main/README.md
   quote: 'fx login google # Google AI Ultra plan'
   retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+- url: https://aistudio.google.com/docs/google-ai-plans
+  quote: Claimed Google Cloud credits apply to Gemini API requests made with a paid API key, both in AI Studio and in external applications.
+  retrieved: "2027-01-01"
+- url: https://aistudio.google.com/learn/claim-google-ai-plan-credits-in-ai-studio
+  quote: Google AI Pro and Ultra plans include monthly promotional Google Cloud credits that accumulate month to month.
+  retrieved: "2027-01-01"
+- url: https://aistudio.google.com/learn/claim-google-ai-plan-credits-in-ai-studio
+  quote: $10 a month for your own apps
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

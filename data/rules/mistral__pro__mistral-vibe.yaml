@@ -1,6 +1,6 @@
 status: allowed
 sign_in_method: oauth
-summary: Mistral Vibe, Mistral's own coding agent, is included in Le Chat Pro.
+summary: Mistral Vibe, Mistral's own coding agent, is included in Mistral Pro.
 how_to: Install Mistral Vibe and sign in with your Mistral account.
 sources:
 - url: https://mistral.ai/pricing

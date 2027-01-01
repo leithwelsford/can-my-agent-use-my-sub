@@ -1,9 +1,19 @@
-status: api-only
+status: allowed
 sign_in_method: api-key
-summary: omp (oh-my-pi) cannot use a Le Chat Pro plan; it connects to Mistral with a Mistral API key, billed separately.
-how_to: Set MISTRAL_API_KEY in your environment.
+summary: Mistral counts third-party coding tools toward the API usage included in Mistral Pro, so you can use the plan in omp (oh-my-pi) with a Mistral API key.
+how_to: Set MISTRAL_API_KEY in your environment. When the plan's included usage runs out, requests can stop, or bill to prepaid credits if you have turned on pay-as-you-go.
+ban_risk_notes: omp also offers /login mistral, which signs in the way Mistral's own Vibe CLI does and uses the plan's Vibe Code quota. Mistral says third-party tools count toward API usage instead, and has not said whether other apps may use the Vibe sign-in. A Mistral API key avoids the question.
 sources:
+- url: https://docs.mistral.ai/admin/billing-usage/subscriptions
+  quote: Usage made through non-Mistral products, such as third-party coding tools and harnesses, counts toward the API monthly usage.
+  retrieved: "2027-01-01"
+- url: https://docs.mistral.ai/admin/billing-usage/subscriptions
+  quote: Pro, Max, and Team plans include both Vibe usage and API usage, as two separate monthly allowances.
+  retrieved: "2027-01-01"
 - url: https://raw.githubusercontent.com/can1357/oh-my-pi/main/docs/providers.md
   quote: '| `mistral` | `MISTRAL_API_KEY` |'
-  retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+  retrieved: "2027-01-01"
+- url: https://raw.githubusercontent.com/can1357/oh-my-pi/main/docs/providers.md
+  quote: 'The browser sign-in mints a regular API key tied to your Mistral plan: its usage counts against the plan''s Vibe Code quota instead of pay-as-you-go API credits.'
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

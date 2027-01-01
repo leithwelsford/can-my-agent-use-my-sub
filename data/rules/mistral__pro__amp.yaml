@@ -1,12 +1,18 @@
-status: api-only
+status: allowed
 sign_in_method: api-key
-summary: Amp cannot use a Le Chat Pro plan, but it can reach Mistral's API with your own key through a Custom URL connection.
-how_to: Add a Custom URL connection in Amp's Model Routing with Mistral's API endpoint and your Mistral API key.
+summary: Mistral counts third-party coding tools toward the API usage included in Mistral Pro, so you can use the plan in Amp with a Mistral API key.
+how_to: Add a Custom URL connection in Amp's Model Routing with Mistral's API endpoint and your Mistral API key. When the plan's included usage runs out, requests can stop, or bill to prepaid credits if you have turned on pay-as-you-go.
 sources:
+- url: https://docs.mistral.ai/admin/billing-usage/subscriptions
+  quote: Usage made through non-Mistral products, such as third-party coding tools and harnesses, counts toward the API monthly usage.
+  retrieved: "2027-01-01"
+- url: https://docs.mistral.ai/admin/billing-usage/subscriptions
+  quote: Pro, Max, and Team plans include both Vibe usage and API usage, as two separate monthly allowances.
+  retrieved: "2027-01-01"
 - url: https://ampcode.com/docs/markdown/customize/model-routing
   quote: any OpenAI- or Anthropic-compatible endpoint through a Custom URL connection
-  retrieved: "2026-12-12"
+  retrieved: "2027-01-01"
 - url: https://ampcode.com/docs/markdown/customize/model-routing
   quote: Amp understands the limit fields that OpenRouter, Anthropic, Groq, Mistral, vLLM, and models.dev use
-  retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

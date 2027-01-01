@@ -1,7 +1,7 @@
 status: pilot
 sign_in_method: oauth
 summary: Google lists Hermes Agent as an eligible app for its Google AI Ultra pilot, which gives personal Ultra subscribers a separate monthly allowance until January 9, 2027. It is for personal projects only. For work or commercial code, Google says to use a paid Gemini API key.
-how_to: Run hermes model, choose Google (Google AI Ultra plan or Gemini API key), then Sign in with Google (AI Ultra). Google asks you to reconnect every 7 days.
+how_to: Run hermes model, choose Google (Google AI Ultra plan or Gemini API key), then Sign in with Google (AI Ultra). Google asks you to reconnect every 7 days. After the pilot ends, Google says to connect a Gemini API key; your plan includes $40 a month in API credits that you can claim for one.
 pilot_ends: "2027-01-09"
 ban_risk_notes: Sign in through the app's own "Google AI Ultra" option only. Google says reusing an Antigravity login, OAuth token, or unofficial plugin or proxy outside the official Antigravity runtime violates the Antigravity terms and may suspend your Antigravity access. Pilot requests follow the Gemini API Unpaid Services terms, so they may be logged and used to improve Google products. Workspace, family-member and Business accounts are not eligible. Google also says not to send confidential or regulated enterprise code through a personal Ultra plan.
 sources:
@@ -22,5 +22,11 @@ sources:
   retrieved: "2027-01-01"
 - url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
   quote: Do not send confidential or regulated enterprise code using a personal Google AI Ultra plan.
+  retrieved: "2027-01-01"
+- url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
+  quote: To keep using third-party apps after you hit your monthly allowance or after the pilot ends, connect a Gemini API key at any time.
+  retrieved: "2027-01-01"
+- url: https://aistudio.google.com/docs/google-ai-plans
+  quote: Google AI Pro and Ultra subscribers can claim monthly Google Cloud credits through a guided flow inside AI Studio.
   retrieved: "2027-01-01"
 last_verified: "2027-01-01"

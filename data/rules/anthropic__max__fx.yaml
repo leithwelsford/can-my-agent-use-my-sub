@@ -1,8 +1,15 @@
-status: unknown
-sign_in_method: none
-summary: 'Checked fx''s authentication docs: fx signs in to Vercel AI Gateway, Google, Codex or Grok, or a custom OpenAI- or Anthropic-compatible endpoint, and does not mention Claude plans.'
+status: api-only
+sign_in_method: api-key
+summary: fx has no Claude plan sign-in, but its docs show how to connect Anthropic's API with an API key. Your plan includes $100 a month in API credits that you can claim for a key.
+how_to: Add an anthropic provider with the anthropic-messages protocol to ~/.fx/settings.json and set ANTHROPIC_API_KEY.
 sources:
 - url: https://fx.sh/docs/getting-started/authentication.md
   quote: fx works with four built-in providers and custom model endpoints.
+  retrieved: "2027-01-01"
+- url: https://fx.sh/docs/configure-fx/custom-model-connections/reference.md
+  quote: For Anthropic's API, pass the key in `headers`
+  retrieved: "2027-01-01"
+- url: https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans
+  quote: Max, Ultra, and Team plans include monthly credits for the Claude Platform.
   retrieved: "2027-01-01"
 last_verified: "2027-01-01"

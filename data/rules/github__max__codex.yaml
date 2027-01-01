@@ -1,7 +1,10 @@
 status: unknown
 sign_in_method: none
-summary: 'Checked Codex''s authentication and configuration docs: they describe signing in with ChatGPT or an OpenAI API key, and adding custom providers with an API key, but say nothing about GitHub Copilot plans or keys.'
+summary: 'Checked GitHub''s and Codex''s docs: GitHub offers Sign in with Copilot in Codex''s VS Code extension, including on your plan, and neither company documents a Copilot sign-in for the Codex CLI.'
 sources:
+- url: https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents
+  quote: The "Sign in with Copilot" option in the OpenAI Codex VS Code extension is only available to GitHub Copilot Pro+ and Copilot Max subscribers.
+  retrieved: "2027-01-01"
 - url: https://learn.chatgpt.com/docs/auth
   quote: 'Codex supports two ways for a person to sign in when using OpenAI models: Sign in with ChatGPT for subscription access Sign in with an API key for usage-based access'
   retrieved: "2027-01-01"

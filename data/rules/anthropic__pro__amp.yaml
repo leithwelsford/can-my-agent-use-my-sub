@@ -1,7 +1,7 @@
 status: grey
 sign_in_method: oauth
 summary: Amp lets you link a Claude subscription and runs it through the Claude Agent SDK on Amp's servers; Anthropic allows third-party apps to offer Claude login only when it has approved them, and has not said publicly whether Amp is approved.
-ban_risk_notes: If Amp is not approved, this is the kind of use Anthropic says it "reserves the right to take measures to enforce" against. An Anthropic API key in Amp avoids the question.
+ban_risk_notes: If Amp is not approved, this is the kind of use Anthropic says it "reserves the right to take measures to enforce" against. Anthropic also says it may charge third-party tool use to paid usage credits instead of your plan. An Anthropic API key in Amp avoids the question.
 sources:
 - url: https://ampcode.com/docs/markdown/model-selector
   quote: It runs through the [Claude Agent SDK](https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan) on Amp's servers, so nothing needs to be installed in your orb or on your runner.
@@ -11,5 +11,8 @@ sources:
   retrieved: "2027-01-01"
 - url: https://code.claude.com/docs/en/legal-and-compliance
   quote: Each end user must authenticate with their own Anthropic API key, Claude subscription plan credentials, or 3P inference provider credential
+  retrieved: "2027-01-01"
+- url: https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account
+  quote: Anthropic may at its discretion allow paid subscribers who have enabled usage credits to use certain third-party tools to access Anthropic services included in paid subscription plans, but reserves the right to draw use of such third-party tools from usage credits rather than subscription limits.
   retrieved: "2027-01-01"
 last_verified: "2027-01-01"

@@ -1,11 +1,18 @@
-status: unknown
-sign_in_method: none
-summary: Checked Pi's subscriptions doc, which does not list a Claude plan; Pi's AI library accepts an ANTHROPIC_OAUTH_TOKEN, but neither Pi nor Anthropic says where it comes from or whether a Claude plan may be used this way.
+status: grey
+sign_in_method: oauth
+summary: Pi's AI library includes its own login for a Claude Pro or Max subscription, though Pi's subscriptions guide does not list Claude. Anthropic allows third-party apps to offer Claude login only when it has approved them, and has not said publicly whether Pi is approved.
+ban_risk_notes: If Pi is not approved, this is the kind of use Anthropic says it "reserves the right to take measures to enforce" against, and it "may do so without prior notice." An Anthropic API key in Pi avoids the question.
 sources:
+- url: https://code.claude.com/docs/en/legal-and-compliance
+  quote: Anthropic does not permit third-party developers to offer Claude.ai login into their own applications, or to route requests through Free, Pro, Max, or Ultra plan credentials on behalf of their users.
+  retrieved: "2027-01-01"
+- url: https://code.claude.com/docs/en/agent-sdk/overview
+  quote: Unless previously approved, Anthropic does not allow third party developers to offer claude.ai login or rate limits for their products, including agents built on the Claude Agent SDK.
+  retrieved: "2027-01-01"
+- url: https://raw.githubusercontent.com/earendil-works/pi/main/packages/ai/README.md
+  quote: '- **Anthropic** (Claude Pro/Max subscription)'
+  retrieved: "2027-01-01"
 - url: https://raw.githubusercontent.com/earendil-works/pi/main/packages/coding-agent/docs/subscriptions.md
   quote: Each provider decides which plans include API use, which models you get, and how much. Check the provider's own terms.
-  retrieved: "2027-01-01"
-- url: https://raw.githubusercontent.com/badlogic/pi-mono/main/packages/ai/README.md
-  quote: '| Anthropic | `ANTHROPIC_API_KEY` or `ANTHROPIC_OAUTH_TOKEN` |'
   retrieved: "2027-01-01"
 last_verified: "2027-01-01"

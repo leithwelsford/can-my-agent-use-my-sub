@@ -1,0 +1,11 @@
+status: unknown
+sign_in_method: none
+summary: Mistral counts third-party coding tools toward the API usage included in Mistral Max, but OpenCode's providers page does not mention Mistral. It only points to a general catalog where you enter each provider's credentials.
+sources:
+- url: https://docs.mistral.ai/admin/billing-usage/subscriptions
+  quote: Usage made through non-Mistral products, such as third-party coding tools and harnesses, counts toward the API monthly usage.
+  retrieved: "2027-01-01"
+- url: https://opencode.ai/docs/providers/
+  quote: Run /connect , choose a provider, and enter its credentials.
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

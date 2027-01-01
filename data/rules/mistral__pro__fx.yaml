@@ -1,11 +1,11 @@
 status: unknown
 sign_in_method: none
-summary: 'Checked fx''s authentication and custom connection docs: fx signs in to Vercel AI Gateway, Google, Codex or Grok, or a custom OpenAI-compatible endpoint, and does not mention Mistral.'
+summary: Mistral counts third-party coding tools toward the API usage included in Mistral Pro, but fx's docs do not mention Mistral. They only say you can connect any OpenAI- or Anthropic-compatible server.
 sources:
-- url: https://fx.sh/docs/getting-started/authentication.md
-  quote: Open fx and run `/provider` to choose where fx sends model requests and how you connect.
-  retrieved: "2026-12-12"
+- url: https://docs.mistral.ai/admin/billing-usage/subscriptions
+  quote: Usage made through non-Mistral products, such as third-party coding tools and harnesses, counts toward the API monthly usage.
+  retrieved: "2027-01-01"
 - url: https://fx.sh/docs/configure-fx/custom-model-connections.md
-  quote: For OpenRouter, vLLM, or another endpoint that accepts bearer authentication
-  retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+  quote: Add any server that speaks `openai-chat-completions`, `openai-responses`, or `anthropic-messages` under `providers` in `~/.fx/settings.json`.
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

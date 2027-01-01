@@ -4,8 +4,8 @@ summary: Hermes Agent's own docs say Claude Pro subscribers cannot use its Claud
 sources:
 - url: https://hermesagent.com/docs/integrations/providers
   quote: Claude Pro subscribers cannot use this path.
-  retrieved: "2026-12-13"
+  retrieved: "2027-01-01"
 - url: https://hermesagent.com/docs/integrations/providers
   quote: It only works if you're on a Claude Max plan and have purchased extra usage credits
-  retrieved: "2026-12-13"
-last_verified: "2026-12-13"
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

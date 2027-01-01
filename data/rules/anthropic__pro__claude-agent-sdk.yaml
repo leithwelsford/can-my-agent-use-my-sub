@@ -6,8 +6,8 @@ ban_risk_notes: Anthropic says advertised plan limits "assume ordinary, individu
 sources:
 - url: https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan
   quote: when you’re signed in with your Claude plan, the Claude Agent SDK and claude -p still draw from your subscription limits.
-  retrieved: "2026-12-12"
+  retrieved: "2027-01-01"
 - url: https://code.claude.com/docs/en/agent-sdk/overview
   quote: Unless previously approved, Anthropic does not allow third party developers to offer claude.ai login or rate limits for their products, including agents built on the Claude Agent SDK.
-  retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

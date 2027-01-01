@@ -5,8 +5,8 @@ ban_risk_notes: Amp sends model requests from its own servers, not from your mac
 sources:
 - url: https://ampcode.com/docs/markdown/customize/model-routing
   quote: ask Puck to connect your Copilot subscription
-  retrieved: "2026-12-12"
+  retrieved: "2027-01-01"
 - url: https://ampcode.com/docs/markdown/customize/model-routing
   quote: Amp sends model requests from its own servers.
-  retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

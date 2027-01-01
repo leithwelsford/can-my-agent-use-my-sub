@@ -7,20 +7,20 @@ ban_risk_notes: Sign in through the app's own "Google AI Ultra" option only. Goo
 sources:
 - url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
   quote: Only connect your Google AI Ultra plan to the officially listed eligible apps on this page (Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi).
-  retrieved: "2026-12-12"
+  retrieved: "2027-01-01"
 - url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
   quote: This is a fixed 30-day pilot ending on January 9, 2027
-  retrieved: "2026-12-12"
+  retrieved: "2027-01-01"
 - url: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
   quote: Today, we’re launching a new pilot that lets Google AI Ultra subscribers use their personal plan
-  retrieved: "2026-12-12"
+  retrieved: "2027-01-01"
 - url: https://raw.githubusercontent.com/vercel-labs/fx/main/README.md
   quote: 'fx login google # Google AI Ultra plan'
-  retrieved: "2026-12-12"
+  retrieved: "2027-01-01"
 - url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
   quote: For work or commercial code, connect a paid Gemini API key backed by Google Cloud Billing under the Paid Services terms.
-  retrieved: "2026-12-14"
+  retrieved: "2027-01-01"
 - url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
   quote: Do not send confidential or regulated enterprise code using a personal Google AI Ultra plan.
-  retrieved: "2026-12-14"
-last_verified: "2026-12-12"
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

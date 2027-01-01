@@ -1,15 +1,24 @@
 status: api-only
 sign_in_method: api-key
-summary: Grok Build cannot use a Google AI plan, but you can add a Gemini API key from Google AI Studio, billed by the provider.
-how_to: Open Grok Build Settings > Models, find the provider and paste your API key.
+summary: Grok Build cannot use a Google AI plan, but you can add a Gemini API key from Google AI Studio. API use is pay-as-you-go, but Google AI Pro includes $10 a month in Gemini API credits that you can claim and spend on it.
+how_to: Open Grok Build Settings > Models, find the provider and paste your API key. To use the credits, claim them in Google AI Studio and set up billing for the key, which usually needs a $5 deposit.
 sources:
 - url: https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys
   quote: Find the provider you want (OpenAI, Anthropic, Google, Azure, or AWS Bedrock) Paste your API key into the text field
-  retrieved: "2026-12-12"
+  retrieved: "2027-01-01"
 - url: https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys
   quote: 'Google: Gemini models available through the Google AI API.'
-  retrieved: "2026-12-12"
+  retrieved: "2027-01-01"
 - url: https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys
   quote: Your provider (OpenAI, Anthropic, Google, and others) bills you directly for the model cost of those requests.
-  retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+  retrieved: "2027-01-01"
+- url: https://aistudio.google.com/docs/google-ai-plans
+  quote: Claimed Google Cloud credits apply to Gemini API requests made with a paid API key, both in AI Studio and in external applications.
+  retrieved: "2027-01-01"
+- url: https://aistudio.google.com/learn/claim-google-ai-plan-credits-in-ai-studio
+  quote: Google AI Pro and Ultra plans include monthly promotional Google Cloud credits that accumulate month to month.
+  retrieved: "2027-01-01"
+- url: https://aistudio.google.com/learn/claim-google-ai-plan-credits-in-ai-studio
+  quote: $10 a month for your own apps
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

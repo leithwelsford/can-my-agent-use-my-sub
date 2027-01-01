@@ -1,0 +1,18 @@
+status: allowed
+sign_in_method: api-key
+summary: Mistral counts third-party coding tools toward the API usage included in Mistral Max, so you can use the plan in Hermes Agent with a Mistral API key.
+how_to: Run hermes model, choose Custom endpoint, and enter https://api.mistral.ai/v1 and your Mistral API key. When the plan's included usage runs out, requests can stop, or bill to prepaid credits if you have turned on pay-as-you-go.
+sources:
+- url: https://docs.mistral.ai/admin/billing-usage/subscriptions
+  quote: Usage made through non-Mistral products, such as third-party coding tools and harnesses, counts toward the API monthly usage.
+  retrieved: "2027-01-01"
+- url: https://docs.mistral.ai/admin/billing-usage/subscriptions
+  quote: Pro, Max, and Team plans include both Vibe usage and API usage, as two separate monthly allowances.
+  retrieved: "2027-01-01"
+- url: https://hermesagent.com/docs/integrations/providers
+  quote: 'Any service with an OpenAI-compatible API works. Some popular options:'
+  retrieved: "2027-01-01"
+- url: https://hermesagent.com/docs/integrations/providers
+  quote: Mistral AI https://api.mistral.ai/v1 Mistral models
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

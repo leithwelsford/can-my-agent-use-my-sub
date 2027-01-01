@@ -1,8 +1,19 @@
-status: unknown
-sign_in_method: none
-summary: 'Checked OpenCode''s providers page: Sign in with ChatGPT is described for Plus and Pro plans only, and Go is not mentioned.'
+status: allowed
+sign_in_method: oauth
+summary: OpenAI lists OpenCode as an open-source integration for Sign in with ChatGPT, and says eligible Go subscribers can use their plan in supported apps.
+how_to: Run /connect, choose OpenAI, then Sign in with ChatGPT (not a legacy Codex sign-in method).
+ban_risk_notes: 'OpenAI''s terms say the plan must serve only you: no sharing one subscription between people, and requests must come from your own machine or a remote runtime only you control. OpenCode''s own docs mention only Plus and Pro.'
 sources:
+- url: https://learn.chatgpt.com/docs/sign-in-with-chatgpt
+  quote: In supported apps, eligible ChatGPT Go, Plus, Pro, and Business subscribers can also choose to use their ChatGPT plan for AI requests.
+  retrieved: "2027-01-01"
+- url: https://learn.chatgpt.com/docs/sign-in-with-chatgpt
+  quote: 'Open-source integrations: OpenClaw OpenCode Pi T3'
+  retrieved: "2027-01-01"
+- url: https://openai.com/policies/sign-in-with-chatgpt-terms/
+  quote: Any persistent storage of Authentication Tokens must be local and under the user’s control, not in a remote or managed environment.
+  retrieved: "2027-01-01"
 - url: https://opencode.ai/docs/providers/
   quote: Use a ChatGPT Plus or Pro plan instead of an OpenAI API key.
-  retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

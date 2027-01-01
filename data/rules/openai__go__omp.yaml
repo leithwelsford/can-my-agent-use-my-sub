@@ -1,0 +1,11 @@
+status: unknown
+sign_in_method: none
+summary: Checked omp's README and provider docs, which offer a Codex sign-in without saying which ChatGPT plans work, and OpenAI's list of supported apps, which does not include omp.
+sources:
+- url: https://raw.githubusercontent.com/can1357/oh-my-pi/main/README.md
+  quote: OpenAI Codex `oauth`
+  retrieved: "2027-01-01"
+- url: https://learn.chatgpt.com/docs/sign-in-with-chatgpt
+  quote: 'Apps with ChatGPT plan usage: Amp Code Conductor Dactyl Devin Hermes Agent Hyperagent Kilo Code Lovable (coming soon) Notion Vercel Vorflux Warp'
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

@@ -5,8 +5,8 @@ ban_risk_notes: Google says this "may result in permanent loss of access to this
 sources:
 - url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
   quote: Only connect your Google AI Ultra plan to the officially listed eligible apps on this page (Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi).
-  retrieved: "2026-12-12"
+  retrieved: "2027-01-01"
 - url: https://aistudio.google.com/docs/google-ai-plan-in-other-apps
   quote: Using unlisted apps, unofficial plugins, or proxies violates our Terms of Service and may result in permanent loss of access to this feature.
-  retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

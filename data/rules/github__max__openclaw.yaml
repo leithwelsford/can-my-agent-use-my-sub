@@ -4,5 +4,5 @@ summary: OpenClaw can sign in to GitHub Copilot, but GitHub has published no rul
 sources:
 - url: https://raw.githubusercontent.com/openclaw/openclaw/main/docs/providers/github-copilot.md
   quote: openclaw models auth login-github-copilot
-  retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

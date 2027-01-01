@@ -5,5 +5,5 @@ ban_risk_notes: The plugin is unsupported by Hermes's own makers.
 sources:
 - url: https://hermesagent.com/docs/integrations/providers
   quote: They ship as the github-copilot labs plugin — built by Nous Research, but not supported
-  retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

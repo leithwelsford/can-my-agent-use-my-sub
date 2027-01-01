@@ -1,0 +1,11 @@
+status: unknown
+sign_in_method: none
+summary: Mistral counts third-party coding tools toward the API usage included in Mistral Max, but fx's docs do not mention Mistral. They only say you can connect any OpenAI- or Anthropic-compatible server.
+sources:
+- url: https://docs.mistral.ai/admin/billing-usage/subscriptions
+  quote: Usage made through non-Mistral products, such as third-party coding tools and harnesses, counts toward the API monthly usage.
+  retrieved: "2027-01-01"
+- url: https://fx.sh/docs/configure-fx/custom-model-connections.md
+  quote: Add any server that speaks `openai-chat-completions`, `openai-responses`, or `anthropic-messages` under `providers` in `~/.fx/settings.json`.
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

@@ -2,8 +2,14 @@ name: Mistral AI
 url: https://mistral.ai/pricing
 plans:
 - id: pro
-  name: Le Chat Pro
+  name: Mistral Pro
   price_usd_month: 14.99
-  billing_notes: $14.99 per month, excluding taxes. Includes full access to Mistral Vibe.
+  billing_notes: '$14.99 per month, excluding taxes. Includes two monthly allowances: one for Mistral Vibe and one for the Mistral API, which also covers third-party coding tools.'
+  api_equivalent_models:
+  - mistral-large-4
+- id: max
+  name: Mistral Max
+  price_usd_month: 74.99
+  billing_notes: $74.99 per month, excluding taxes. Everything in Pro, with 5x Pro's usage in Vibe and in the API.
   api_equivalent_models:
   - mistral-large-4

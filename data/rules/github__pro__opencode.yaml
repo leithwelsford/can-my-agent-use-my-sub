@@ -1,11 +1,15 @@
-status: grey
+status: allowed
 sign_in_method: oauth
-summary: OpenCode can sign in to GitHub Copilot, but GitHub has published no rule allowing or banning it. GitHub's usage metrics docs do name OpenCode as a tool that uses Copilot as a model provider.
+summary: GitHub officially supports using a paid Copilot subscription with OpenCode.
+how_to: In OpenCode, run /connect, select GitHub Copilot and complete the GitHub device login.
 sources:
+- url: https://github.blog/changelog/2026-01-16-github-copilot-now-supports-opencode/
+  quote: GitHub is officially supporting using your Copilot Pro, Pro+, Business, or Enterprise subscription with OpenCode.
+  retrieved: "2027-01-01"
+- url: https://github.blog/changelog/2026-01-16-github-copilot-now-supports-opencode/
+  quote: All developers with paid GitHub Copilot subscriptions (Pro, Pro+, Business, or Enterprise) can now authenticate into OpenCode using their Copilot credentials—no additional AI license needed.
+  retrieved: "2027-01-01"
 - url: https://opencode.ai/docs/providers/
   quote: GitHub Copilot supports device OAuth rather than manual API-key entry.
-  retrieved: "2026-12-12"
-- url: https://docs.github.com/en/copilot/reference/copilot-usage-metrics/metrics-api-fields
-  quote: These metrics are counted server-side, so they include tools that use Copilot as a model provider even when those tools send no editor telemetry, such as OpenCode.
-  retrieved: "2026-12-12"
-last_verified: "2026-12-12"
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"

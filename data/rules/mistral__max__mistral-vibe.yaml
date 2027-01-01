@@ -1,0 +1,12 @@
+status: allowed
+sign_in_method: oauth
+summary: Mistral Vibe, Mistral's own coding agent, is included in Mistral Max, with five times Pro's usage.
+how_to: Install Mistral Vibe and sign in with your Mistral account.
+sources:
+- url: https://mistral.ai/pricing
+  quote: 5x Pro's usage in Vibe, in the CLI, IDE, or on web.
+  retrieved: "2027-01-01"
+- url: https://raw.githubusercontent.com/mistralai/mistral-vibe/main/README.md
+  quote: sign in with your Mistral account or an API key
+  retrieved: "2027-01-01"
+last_verified: "2027-01-01"
